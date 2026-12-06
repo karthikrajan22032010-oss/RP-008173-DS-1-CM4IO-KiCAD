@@ -1,0 +1,2427 @@
+Info: Processing symbol 'BT1:Battery:BatteryHolder_Keystone_3034_1x20mm'.
+Info: Processing symbol 'C32:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C60:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'D1:LED_SMD:LED_0603_1608Metric'.
+Info: Processing symbol 'J7:CM4IO:SDCARD_MOLEX_503398-1892'.
+Info: Processing symbol 'J22:CM4IO:EDAC 690-019-298-412'.
+Info: Processing symbol 'C57:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'C47:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'H7:MountingHole:MountingHole_2.7mm_M2.5'.
+Info: Processing symbol 'C9:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'C27:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C38:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C18:Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D'.
+Info: Processing symbol 'C1:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'J1:Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical'.
+Info: Processing symbol 'D4:Diode_SMD:D_0201_0603Metric'.
+Info: Processing symbol 'C33:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C43:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'H5:MountingHole:MountingHole_2.7mm_M2.5'.
+Info: Processing symbol 'J10:CM4IO:EDAC 690-019-298-412'.
+Info: Processing symbol 'J5:CM4IO:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal'.
+Info: Processing symbol 'J15:CM4IO:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal'.
+Info: Processing symbol 'C10:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C64:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'C28:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C3:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'C22:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'C61:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'H3:MountingHole:MountingHole_2.7mm_M2.5'.
+Info: Processing symbol 'C39:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C49:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C34:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'J4:CM4IO:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal'.
+Info: Processing symbol 'D2:LED_SMD:LED_0603_1608Metric'.
+Info: Processing symbol 'C11:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'C44:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C58:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'C4:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'J17:Connector:FanPinHeader_1x04_P2.54mm_Vertical'.
+Info: Processing symbol 'C23:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'C29:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'J12:CM4IO:PCIex1-36'.
+Info: Processing symbol 'J8:Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical'.
+Info: Processing symbol 'J3:Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical'.
+Info: Processing symbol 'H1:MountingHole:MountingHole_2.7mm_M2.5'.
+Info: Processing symbol 'C40:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'C12:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'C35:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C5:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'J11:CM4IO:USB_Micro-B_EDAC_UCON00686'.
+Info: Processing symbol 'H8:MountingHole:MountingHole_2.7mm_M2.5'.
+Info: Processing symbol 'C51:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C24:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'H6:MountingHole:MountingHole_2.7mm_M2.5'.
+Info: Processing symbol 'C45:Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D'.
+Info: Processing symbol 'C62:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'C30:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C65:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'J6:Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical'.
+Info: Processing symbol 'C13:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'C6:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C59:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'J14:Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical'.
+Info: Processing symbol 'C36:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'H4:MountingHole:MountingHole_2.7mm_M2.5'.
+Info: Processing symbol 'C41:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'D3:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'C25:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'J9:Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical'.
+Info: Processing symbol 'J20:Connector_PinHeader_1.00mm:PinHeader_1x04_P1.00mm_Horizontal'.
+Info: Processing symbol 'C31:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C7:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'C52:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C14:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'C46:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'J2:Connector_PinHeader_2.54mm:PinHeader_2x07_P2.54mm_Vertical'.
+Info: Processing symbol 'J13:CM4IO:MOLEX_USB_67298-4090'.
+Info: Processing symbol 'H2:MountingHole:MountingHole_2.7mm_M2.5'.
+Info: Processing symbol 'J19:CM4IO:BarrelJack_Horizontal'.
+Info: Processing symbol 'C37:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C63:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'C26:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C8:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'C42:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'J16:CM4IO:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal'.
+Info: Processing symbol 'C15:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'L3:Inductor_SMD:L_Bourns_SRN6045TA'.
+Info: Processing symbol 'L5:Inductor_SMD:L_Bourns_SRN6045TA'.
+Info: Processing symbol 'Module1:CM4IO:Raspberry-Pi-4-Compute-Module'.
+Info: Processing symbol 'Q1:Package_SON:Diodes_PowerDI3333-8'.
+Info: Processing symbol 'R1:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R2:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R3:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R4:Resistor_SMD:R_2010_5025Metric_Pad1.40x2.65mm_HandSolder'.
+Info: Processing symbol 'R5:Resistor_SMD:R_2010_5025Metric_Pad1.40x2.65mm_HandSolder'.
+Info: Processing symbol 'R6:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R7:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R8:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R9:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R10:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R11:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R12:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R13:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R14:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R15:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R16:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R17:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R18:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R19:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R20:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R21:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R22:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R23:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R24:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R25:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R26:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R27:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R28:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R29:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'R30:Resistor_SMD:R_0402_1005Metric'.
+Info: Processing symbol 'TP1:TestPoint:TestPoint_Pad_2.0x2.0mm'.
+Info: Processing symbol 'TP2:TestPoint:TestPoint_Pad_2.0x2.0mm'.
+Info: Processing symbol 'TP3:TestPoint:TestPoint_Pad_2.0x2.0mm'.
+Info: Processing symbol 'TP4:TestPoint:TestPoint_Pad_2.0x2.0mm'.
+Info: Processing symbol 'TP5:TestPoint:TestPoint_Pad_2.0x2.0mm'.
+Info: Processing symbol 'TP6:TestPoint:TestPoint_Pad_2.0x2.0mm'.
+Info: Processing symbol 'U1:Package_SON:USON-10_2.5x1.0mm_P0.5mm'.
+Info: Processing symbol 'U2:Package_SON:USON-10_2.5x1.0mm_P0.5mm'.
+Info: Processing symbol 'U3:CM4IO:TRJG0926HENL'.
+Info: Processing symbol 'U4:Package_SON:USON-10_2.5x1.0mm_P0.5mm'.
+Info: Processing symbol 'U5:Package_TO_SOT_SMD:SOT-353_SC-70-5'.
+Info: Processing symbol 'U6:Package_DFN_QFN:QFN-36-1EP_6x6mm_P0.5mm_EP3.7x3.7mm'.
+Info: Processing symbol 'U8:Package_SO:SOIC-8_3.9x4.9mm_P1.27mm'.
+Info: Processing symbol 'U9:Package_TO_SOT_SMD:SOT-353_SC-70-5'.
+Info: Processing symbol 'U11:Package_SO:MSOP-8_3x3mm_P0.65mm'.
+Info: Processing symbol 'U12:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'U13:Package_SO:MSOP-10_3x3mm_P0.5mm'.
+Info: Processing symbol 'U14:Package_TO_SOT_SMD:SOT-353_SC-70-5'.
+Info: Processing symbol 'U15:CM4IO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm_ThermalVias'.
+Info: Processing symbol 'U16:Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm_ThermalVias'.
+Info: Processing symbol 'U18:Package_TO_SOT_SMD:SOT-23-5'.
+Info: Processing symbol 'Y1:Crystal:Crystal_SMD_HC49-SD'.
+Info: Processing symbol 'Y2:Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm'.
+Changed C6 value from C_0805_2012Metric to 10u.
+Updated C6 symbol association from  to /3d89f9f9-d3ea-4966-8578-f5d6213671f5.
+Updated C6 fields.
+Updated C6 sheetname to '/'.
+Updated C6 footprint filters to 'C_*'.
+Connected C6 pin 2 to GND.
+Connected C6 pin 1 to /+3.3v.
+Updated C6 unit metadata.
+Added C7 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C7.
+Changed C7 value from C_0402_1005Metric to 100n.
+Updated C7 symbol association from  to /beb6c541-6c3f-43c6-9439-ac3b6bddfd72.
+Updated C7 fields.
+Updated C7 sheetname to '/'.
+Updated C7 footprint filters to 'C_*'.
+Connected C7 pin 2 to GND.
+Connected C7 pin 1 to /+3.3v.
+Updated C7 unit metadata.
+Added C8 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C8.
+Changed C8 value from C_0402_1005Metric to 27pF.
+Updated C8 symbol association from  to /845c6c90-1809-4bd5-b081-4d7e162af3be.
+Updated C8 fields.
+Updated C8 sheetname to '/'.
+Updated C8 footprint filters to 'C_*'.
+Add net Net-(U6-XTALIN/CLKIN).
+Connected C8 pin 1 to Net-(U6-XTALIN/CLKIN).
+Connected C8 pin 2 to GND.
+Updated C8 unit metadata.
+Added C9 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C9.
+Changed C9 value from C_0402_1005Metric to 27pF.
+Updated C9 symbol association from  to /9d1747fc-7111-41e7-9a01-188a24c86e3c.
+Updated C9 fields.
+Updated C9 sheetname to '/'.
+Updated C9 footprint filters to 'C_*'.
+Connected C9 pin 2 to GND.
+Add net Net-(U6-XTALOUT).
+Connected C9 pin 1 to Net-(U6-XTALOUT).
+Updated C9 unit metadata.
+Added C10 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C10.
+Changed C10 value from C_0805_2012Metric to 10u.
+Updated C10 symbol association from  to /f3990fe2-8cae-4b13-af92-cfc7f2032cab.
+Updated C10 fields.
+Updated C10 sheetname to '/'.
+Updated C10 footprint filters to 'C_*'.
+Connected C10 pin 2 to GND.
+Connected C10 pin 1 to /+3.3v.
+Updated C10 unit metadata.
+Added C11 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C11.
+Changed C11 value from C_0402_1005Metric to 100n.
+Updated C11 symbol association from  to /c36030cc-a97d-4998-8b99-3e63d1fd1bf9.
+Updated C11 fields.
+Updated C11 sheetname to '/'.
+Updated C11 footprint filters to 'C_*'.
+Connected C11 pin 2 to GND.
+Connected C11 pin 1 to /+3.3v.
+Updated C11 unit metadata.
+Added C12 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C12.
+Changed C12 value from C_0402_1005Metric to 100n.
+Updated C12 symbol association from  to /e4f8efdb-1501-495d-8e0f-e77dad18407e.
+Updated C12 fields.
+Updated C12 sheetname to '/'.
+Updated C12 footprint filters to 'C_*'.
+Connected C12 pin 2 to GND.
+Add net /+5v.
+Connected C12 pin 1 to /+5v.
+Updated C12 unit metadata.
+Added C13 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C13.
+Changed C13 value from C_0402_1005Metric to 100n.
+Updated C13 symbol association from  to /1c5f8372-39cb-4cbb-9c1c-92d6ca484262.
+Updated C13 fields.
+Updated C13 sheetname to '/'.
+Updated C13 footprint filters to 'C_*'.
+Add net /HDMI_5v.
+Connected C13 pin 1 to /HDMI_5v.
+Connected C13 pin 2 to GND.
+Updated C13 unit metadata.
+Added C14 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C14.
+Changed C14 value from C_0402_1005Metric to 100n.
+Updated C14 symbol association from  to /e576d7fd-5449-4c3a-a1b8-1df2de9b5b0e.
+Updated C14 fields.
+Updated C14 sheetname to '/'.
+Updated C14 footprint filters to 'C_*'.
+Connected C14 pin 2 to GND.
+Connected C14 pin 1 to /+3.3v.
+Updated C14 unit metadata.
+Added C15 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C15.
+Changed C15 value from C_0402_1005Metric to 100n.
+Updated C15 symbol association from  to /53b6da75-789f-4919-a640-c029afe35184.
+Updated C15 fields.
+Updated C15 sheetname to '/'.
+Updated C15 footprint filters to 'C_*'.
+Connected C15 pin 2 to GND.
+Connected C15 pin 1 to /+3.3v.
+Updated C15 unit metadata.
+Added C18 (footprint 'Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D').
+Changed REF** reference designator to C18.
+Changed C18 value from CP_EIA-7343-31_Kemet-D to 100uF.
+Updated C18 symbol association from  to /cc0dbdee-489f-4dcf-948a-e9901d6c8c56.
+Updated C18 fields.
+Updated C18 sheetname to '/'.
+Updated C18 footprint filters to 'CP_*'.
+Connected C18 pin 2 to GND.
+Connected C18 pin 1 to /+5v.
+Updated C18 unit metadata.
+Added C22 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C22.
+Changed C22 value from C_0402_1005Metric to 100n.
+Updated C22 symbol association from  to /e38c02ee-25f6-4c18-83d5-53cc05cfde7c.
+Updated C22 fields.
+Updated C22 sheetname to '/'.
+Updated C22 footprint filters to 'C_*'.
+Connected C22 pin 2 to GND.
+Connected C22 pin 1 to /+5v.
+Updated C22 unit metadata.
+Added C23 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C23.
+Changed C23 value from C_0402_1005Metric to 100n.
+Updated C23 symbol association from  to /00998794-cbec-4d1e-b456-82ad086cb618.
+Updated C23 fields.
+Updated C23 sheetname to '/'.
+Updated C23 footprint filters to 'C_*'.
+Connected C23 pin 2 to GND.
+Connected C23 pin 1 to /+3.3v.
+Updated C23 unit metadata.
+Added C24 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C24.
+Changed C24 value from C_0402_1005Metric to 100n.
+Updated C24 symbol association from  to /ed5dc054-6d5c-473a-a75a-1b1f6b49a8a2.
+Updated C24 fields.
+Updated C24 sheetname to '/'.
+Updated C24 footprint filters to 'C_*'.
+Add net /nRTC_INT.
+Connected C24 pin 2 to /nRTC_INT.
+Add net Net-(C24-Pad1).
+Connected C24 pin 1 to Net-(C24-Pad1).
+Updated C24 unit metadata.
+Added C25 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C25.
+Changed C25 value from C_0805_2012Metric to 10u 35v.
+Updated C25 symbol association from  to /736e3e68-964b-46e0-999a-ce54f0af1fbe.
+Updated C25 fields.
+Updated C25 sheetname to '/'.
+Updated C25 footprint filters to 'C_*'.
+Add net /+12v.
+Connected C25 pin 1 to /+12v.
+Connected C25 pin 2 to GND.
+Updated C25 unit metadata.
+Added C26 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C26.
+Changed C26 value from C_0805_2012Metric to 10u 35v.
+Updated C26 symbol association from  to /44f80cad-bb5d-4a57-9bed-f0c293bd13ef.
+Updated C26 fields.
+Updated C26 sheetname to '/'.
+Updated C26 footprint filters to 'C_*'.
+Connected C26 pin 2 to GND.
+Connected C26 pin 1 to /+12v.
+Updated C26 unit metadata.
+Added C27 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C27.
+Changed C27 value from C_0805_2012Metric to 10u 35v.
+Updated C27 symbol association from  to /7c1b9e95-90cc-49d6-85ad-f40eb385b8d0.
+Updated C27 fields.
+Updated C27 sheetname to '/'.
+Updated C27 footprint filters to 'C_*'.
+Connected C27 pin 1 to /+12v.
+Connected C27 pin 2 to GND.
+Updated C27 unit metadata.
+Added C28 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C28.
+Changed C28 value from C_0805_2012Metric to 10u 35v.
+Updated C28 symbol association from  to /8367882a-b464-44a1-9f1a-028ca8460a2b.
+Updated C28 fields.
+Updated C28 sheetname to '/'.
+Updated C28 footprint filters to 'C_*'.
+Connected C28 pin 2 to GND.
+Connected C28 pin 1 to /+12v.
+Updated C28 unit metadata.
+Added C29 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C29.
+Changed C29 value from C_0402_1005Metric to 100n.
+Updated C29 symbol association from  to /42b61651-c0a4-479f-a629-2b2b53cde8b6.
+Updated C29 fields.
+Updated C29 sheetname to '/'.
+Updated C29 footprint filters to 'C_*'.
+Add net Net-(C29-Pad1).
+Connected C29 pin 1 to Net-(C29-Pad1).
+Add net Net-(U15-BST).
+Connected C29 pin 2 to Net-(U15-BST).
+Updated C29 unit metadata.
+Added C30 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C30.
+Changed C30 value from C_0805_2012Metric to 10u.
+Updated C30 symbol association from  to /45f52cf2-3a6f-485a-bdc3-3b6d66869bcf.
+Updated C30 fields.
+Updated C30 sheetname to '/'.
+Updated C30 footprint filters to 'C_*'.
+Connected C30 pin 2 to GND.
+Connected C30 pin 1 to /+3.3v.
+Updated C30 unit metadata.
+Added C31 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C31.
+Changed C31 value from C_0805_2012Metric to 10u.
+Updated C31 symbol association from  to /8ecce9ce-1143-4535-baa7-3b760df5e2ac.
+Updated C31 fields.
+Updated C31 sheetname to '/'.
+Updated C31 footprint filters to 'C_*'.
+Connected C31 pin 1 to /+3.3v.
+Connected C31 pin 2 to GND.
+Updated C31 unit metadata.
+Added C32 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C32.
+Changed C32 value from C_0805_2012Metric to 10u.
+Updated C32 symbol association from  to /0d47a58d-8b4a-4943-a7b1-cea29fb388a6.
+Updated C32 fields.
+Updated C32 sheetname to '/'.
+Updated C32 footprint filters to 'C_*'.
+Connected C32 pin 2 to GND.
+Connected C32 pin 1 to /+3.3v.
+Updated C32 unit metadata.
+Added C33 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C33.
+Changed C33 value from C_0805_2012Metric to 10u.
+Updated C33 symbol association from  to /f5ccdec4-a5c8-42cb-a4bd-9f87a9da2c1c.
+Updated C33 fields.
+Updated C33 sheetname to '/'.
+Updated C33 footprint filters to 'C_*'.
+Connected C33 pin 1 to /+3.3v.
+Connected C33 pin 2 to GND.
+Updated C33 unit metadata.
+Added C34 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C34.
+Changed C34 value from C_0805_2012Metric to 10u 35v.
+Updated C34 symbol association from  to /c85dfd0d-34ac-4262-bd84-3fced2c10d9f.
+Updated C34 fields.
+Updated C34 sheetname to '/'.
+Updated C34 footprint filters to 'C_*'.
+Connected C34 pin 1 to /+12v.
+Connected C34 pin 2 to GND.
+Updated C34 unit metadata.
+Added C35 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C35.
+Changed C35 value from C_0805_2012Metric to 10u 35v.
+Updated C35 symbol association from  to /9b43bab3-8166-4230-b83a-da6aa9fc95e3.
+Updated C35 fields.
+Updated C35 sheetname to '/'.
+Updated C35 footprint filters to 'C_*'.
+Connected C35 pin 2 to GND.
+Connected C35 pin 1 to /+12v.
+Updated C35 unit metadata.
+Added C36 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C36.
+Changed C36 value from C_0402_1005Metric to 100n 100v.
+Updated C36 symbol association from  to /0a0cf302-19bf-48b0-8d1b-9f662f018940.
+Updated C36 fields.
+Updated C36 sheetname to '/'.
+Updated C36 footprint filters to 'C_*'.
+Add net Net-(Q1-D).
+Connected C36 pin 1 to Net-(Q1-D).
+Connected C36 pin 2 to GND.
+Updated C36 unit metadata.
+Added C37 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C37.
+Changed C37 value from C_0805_2012Metric to 10u 35v.
+Updated C37 symbol association from  to /c6a2ddff-71d8-4c9c-8505-7cc02992826d.
+Updated C37 fields.
+Updated C37 sheetname to '/'.
+Updated C37 footprint filters to 'C_*'.
+Connected C37 pin 2 to GND.
+Connected C37 pin 1 to /+12v.
+Updated C37 unit metadata.
+Added C38 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C38.
+Changed C38 value from C_0805_2012Metric to 10u 35v.
+Updated C38 symbol association from  to /ecb87bf5-9f26-49f9-8899-f5325e40d304.
+Updated C38 fields.
+Updated C38 sheetname to '/'.
+Updated C38 footprint filters to 'C_*'.
+Connected C38 pin 2 to GND.
+Connected C38 pin 1 to /+12v.
+Updated C38 unit metadata.
+Added C39 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C39.
+Changed C39 value from C_0805_2012Metric to 10u 35v.
+Updated C39 symbol association from  to /01040563-a701-47b8-ac69-fd9050a8d79e.
+Updated C39 fields.
+Updated C39 sheetname to '/'.
+Updated C39 footprint filters to 'C_*'.
+Connected C39 pin 2 to GND.
+Connected C39 pin 1 to /+12v.
+Updated C39 unit metadata.
+Added C40 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C40.
+Changed C40 value from C_0402_1005Metric to 100n.
+Updated C40 symbol association from  to /9fa4554d-815b-43ba-a405-49b847c64258.
+Updated C40 fields.
+Updated C40 sheetname to '/'.
+Updated C40 footprint filters to 'C_*'.
+Add net Net-(D4-A).
+Connected C40 pin 2 to Net-(D4-A).
+Connected C40 pin 1 to /+12v.
+Updated C40 unit metadata.
+Added C41 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C41.
+Changed C41 value from C_0805_2012Metric to 10u 35v.
+Updated C41 symbol association from  to /92ed94cf-3951-4f00-b212-d0e064e380c8.
+Updated C41 fields.
+Updated C41 sheetname to '/'.
+Updated C41 footprint filters to 'C_*'.
+Connected C41 pin 1 to /+12v.
+Connected C41 pin 2 to GND.
+Updated C41 unit metadata.
+Added C42 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C42.
+Changed C42 value from C_0805_2012Metric to 10u 35v.
+Updated C42 symbol association from  to /cbb916e6-148e-437f-ba9c-13af204d2630.
+Updated C42 fields.
+Updated C42 sheetname to '/'.
+Updated C42 footprint filters to 'C_*'.
+Connected C42 pin 2 to GND.
+Connected C42 pin 1 to /+12v.
+Updated C42 unit metadata.
+Added C43 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C43.
+Changed C43 value from C_0805_2012Metric to 10u 35v.
+Updated C43 symbol association from  to /7fb9b318-1f12-45a2-871a-f523f2d929e2.
+Updated C43 fields.
+Updated C43 sheetname to '/'.
+Updated C43 footprint filters to 'C_*'.
+Connected C43 pin 2 to GND.
+Connected C43 pin 1 to /+12v.
+Updated C43 unit metadata.
+Added C44 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C44.
+Changed C44 value from C_0805_2012Metric to 10u 35v.
+Updated C44 symbol association from  to /a8d2175a-03f4-43a9-97ec-826bb8d31cd8.
+Updated C44 fields.
+Updated C44 sheetname to '/'.
+Updated C44 footprint filters to 'C_*'.
+Connected C44 pin 1 to /+12v.
+Connected C44 pin 2 to GND.
+Updated C44 unit metadata.
+Added C45 (footprint 'Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D').
+Changed REF** reference designator to C45.
+Changed C45 value from CP_EIA-7343-31_Kemet-D to 100uF.
+Updated C45 symbol association from  to /2dcff817-b387-4e9d-ae0e-ec3139970baf.
+Updated C45 fields.
+Updated C45 sheetname to '/'.
+Updated C45 footprint filters to 'CP_*'.
+Connected C45 pin 2 to GND.
+Connected C45 pin 1 to /+3.3v.
+Updated C45 unit metadata.
+Added C46 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C46.
+Changed C46 value from C_0402_1005Metric to 100n.
+Updated C46 symbol association from  to /6ad4f2c8-e9b4-4442-bfd8-c2aad05926ae.
+Updated C46 fields.
+Updated C46 sheetname to '/'.
+Updated C46 footprint filters to 'C_*'.
+Add net Net-(U8-VDD).
+Connected C46 pin 1 to Net-(U8-VDD).
+Connected C46 pin 2 to GND.
+Updated C46 unit metadata.
+Added C47 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C47.
+Changed C47 value from C_0805_2012Metric to 10u.
+Updated C47 symbol association from  to /acdb4913-6dc8-4c14-aaf4-bde77372f9ee.
+Updated C47 fields.
+Updated C47 sheetname to '/'.
+Updated C47 footprint filters to 'C_*'.
+Connected C47 pin 1 to /+5v.
+Connected C47 pin 2 to GND.
+Updated C47 unit metadata.
+Added C49 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C49.
+Changed C49 value from C_0805_2012Metric to 10u.
+Updated C49 symbol association from  to /3cfbbd18-91ca-4b3a-8515-1cb09f78f2a3.
+Updated C49 fields.
+Updated C49 sheetname to '/'.
+Updated C49 footprint filters to 'C_*'.
+Connected C49 pin 2 to GND.
+Connected C49 pin 1 to /+5v.
+Updated C49 unit metadata.
+Added C51 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C51.
+Changed C51 value from C_0805_2012Metric to 10u.
+Updated C51 symbol association from  to /381ec2e6-72ef-4ebe-adfa-7ca586cb344b.
+Updated C51 fields.
+Updated C51 sheetname to '/'.
+Updated C51 footprint filters to 'C_*'.
+Connected C51 pin 1 to /+5v.
+Connected C51 pin 2 to GND.
+Updated C51 unit metadata.
+Added C52 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C52.
+Changed C52 value from C_0805_2012Metric to 10u.
+Updated C52 symbol association from  to /67af2506-db89-49f1-8f50-7e99a0dcd026.
+Updated C52 fields.
+Updated C52 sheetname to '/'.
+Updated C52 footprint filters to 'C_*'.
+Connected C52 pin 2 to GND.
+Connected C52 pin 1 to /+5v.
+Updated C52 unit metadata.
+Added C57 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C57.
+Changed C57 value from C_0402_1005Metric to 100n.
+Updated C57 symbol association from  to /360b6b94-68a3-4f4a-9b2a-79bd72536ce4.
+Updated C57 fields.
+Updated C57 sheetname to '/'.
+Updated C57 footprint filters to 'C_*'.
+Add net Net-(U16-BST).
+Connected C57 pin 2 to Net-(U16-BST).
+Add net Net-(C57-Pad1).
+Connected C57 pin 1 to Net-(C57-Pad1).
+Updated C57 unit metadata.
+Added C58 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C58.
+Changed C58 value from C_0402_1005Metric to 100n.
+Updated C58 symbol association from  to /ff1f6052-e9f9-4c06-a927-b6a391132d86.
+Updated C58 fields.
+Updated C58 sheetname to '/'.
+Updated C58 footprint filters to 'C_*'.
+Connected C58 pin 2 to GND.
+Add net Net-(U16-SS).
+Connected C58 pin 1 to Net-(U16-SS).
+Updated C58 unit metadata.
+Added C59 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C59.
+Changed C59 value from C_0402_1005Metric to nf.
+Updated C59 symbol association from  to /90984484-101b-4bbd-8c47-98757c1e00e2.
+Updated C59 fields.
+Updated C59 sheetname to '/'.
+Updated C59 footprint filters to 'C_*'.
+Add net Net-(U16-COMP).
+Connected C59 pin 1 to Net-(U16-COMP).
+Connected C59 pin 2 to GND.
+Updated C59 unit metadata.
+Added C60 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C60.
+Changed C60 value from C_0402_1005Metric to 1.2nF.
+Updated C60 symbol association from  to /060e350d-8a24-438c-baa1-fb3c569db08f.
+Updated C60 fields.
+Updated C60 sheetname to '/'.
+Updated C60 footprint filters to 'C_*'.
+Connected C60 pin 2 to GND.
+Add net Net-(C60-Pad1).
+Connected C60 pin 1 to Net-(C60-Pad1).
+Updated C60 unit metadata.
+Added C61 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C61.
+Changed C61 value from C_0402_1005Metric to nf.
+Updated C61 symbol association from  to /8e3b47cb-a4c4-45ec-9f4d-45f4beff851d.
+Updated C61 fields.
+Updated C61 sheetname to '/'.
+Updated C61 footprint filters to 'C_*'.
+Add net Net-(U16-FB).
+Connected C61 pin 2 to Net-(U16-FB).
+Connected C61 pin 1 to /+5v.
+Updated C61 unit metadata.
+Added C62 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C62.
+Changed C62 value from C_0402_1005Metric to 100n.
+Updated C62 symbol association from  to /5a109c20-0e40-4db5-b87d-363d609d6206.
+Updated C62 fields.
+Updated C62 sheetname to '/'.
+Updated C62 footprint filters to 'C_*'.
+Add net Net-(U15-SS).
+Connected C62 pin 1 to Net-(U15-SS).
+Connected C62 pin 2 to GND.
+Updated C62 unit metadata.
+Added C63 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C63.
+Changed C63 value from C_0402_1005Metric to nf.
+Updated C63 symbol association from  to /c9194aa0-e1e1-4a01-819e-61858475a1c0.
+Updated C63 fields.
+Updated C63 sheetname to '/'.
+Updated C63 footprint filters to 'C_*'.
+Connected C63 pin 2 to GND.
+Add net Net-(U15-COMP).
+Connected C63 pin 1 to Net-(U15-COMP).
+Updated C63 unit metadata.
+Added C64 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C64.
+Changed C64 value from C_0402_1005Metric to 1.2nF.
+Updated C64 symbol association from  to /7714b521-ee61-4441-973b-b7933280d4ba.
+Updated C64 fields.
+Updated C64 sheetname to '/'.
+Updated C64 footprint filters to 'C_*'.
+Connected C64 pin 2 to GND.
+Add net Net-(C64-Pad1).
+Connected C64 pin 1 to Net-(C64-Pad1).
+Updated C64 unit metadata.
+Added C65 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Changed REF** reference designator to C65.
+Changed C65 value from C_0402_1005Metric to nf.
+Updated C65 symbol association from  to /3529bd1d-2cda-490b-ab36-ca4965371b88.
+Updated C65 fields.
+Updated C65 sheetname to '/'.
+Updated C65 footprint filters to 'C_*'.
+Connected C65 pin 1 to /+3.3v.
+Add net Net-(U15-FB).
+Connected C65 pin 2 to Net-(U15-FB).
+Updated C65 unit metadata.
+Added D1 (footprint 'LED_SMD:LED_0603_1608Metric').
+Changed REF** reference designator to D1.
+Changed D1 value from LED_0603_1608Metric to LED Red.
+Updated D1 symbol association from  to /87f86a28-4ca0-4097-a413-b121a213a905.
+Updated D1 fields.
+Updated D1 sheetname to '/'.
+Updated D1 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Add net Net-(D1-K).
+Connected D1 pin 1 to Net-(D1-K).
+Connected D1 pin 2 to /+3.3v.
+Updated D1 unit metadata.
+Added D2 (footprint 'LED_SMD:LED_0603_1608Metric').
+Changed REF** reference designator to D2.
+Changed D2 value from LED_0603_1608Metric to LED Green.
+Updated D2 symbol association from  to /4b43957c-39b0-4eda-a1b0-829410725d35.
+Updated D2 fields.
+Updated D2 sheetname to '/'.
+Updated D2 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Add net Net-(D2-K).
+Connected D2 pin 1 to Net-(D2-K).
+Connected D2 pin 2 to /+3.3v.
+Updated D2 unit metadata.
+Added D3 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Changed REF** reference designator to D3.
+Changed D3 value from SOT-23 to BAT54C-7-F.
+Updated D3 symbol association from  to /601d764e-647d-4d6a-85e6-802fdb8ecb3c.
+Updated D3 fields.
+Updated D3 sheetname to '/'.
+Updated D3 footprint filters to 'SOT?23*'.
+Connected D3 pin 1 to Net-(BT1-+).
+Connected D3 pin 2 to /+3.3v.
+Connected D3 pin 3 to Net-(U8-VDD).
+Updated D3 unit metadata.
+Added D4 (footprint 'Diode_SMD:D_0201_0603Metric').
+Changed REF** reference designator to D4.
+Changed D4 value from D_0201_0603Metric to MMBZ5242BLT3G.
+Updated D4 symbol association from  to /593ec5c5-03cc-488a-b868-f43c49d693e1.
+Updated D4 fields.
+Updated D4 sheetname to '/'.
+Updated D4 footprint filters to 'D*SOT?23*ANK*'.
+Connected D4 pin 1 to /+12v.
+Connected D4 pin 2 to Net-(D4-A).
+Updated D4 unit metadata.
+Added H1 (footprint 'MountingHole:MountingHole_2.7mm_M2.5').
+Changed REF** reference designator to H1.
+Changed H1 value from MountingHole_2.7mm_M2.5 to MountingHole.
+Updated H1 symbol association from  to /e42076c6-dd4c-4e95-a4bb-8eb6bdf15990.
+Updated H1 fields.
+Updated H1 sheetname to '/'.
+Updated H1 footprint filters to 'MountingHole*'.
+Removed H1 'exclude from BOM' fabrication attribute.
+Removed H1 'exclude from position files' fabrication attribute.
+Updated H1 unit metadata.
+Added H2 (footprint 'MountingHole:MountingHole_2.7mm_M2.5').
+Changed REF** reference designator to H2.
+Changed H2 value from MountingHole_2.7mm_M2.5 to MountingHole.
+Updated H2 symbol association from  to /e01dcb39-195f-4bfa-a227-c98916ca3f36.
+Updated H2 fields.
+Updated H2 sheetname to '/'.
+Updated H2 footprint filters to 'MountingHole*'.
+Removed H2 'exclude from BOM' fabrication attribute.
+Removed H2 'exclude from position files' fabrication attribute.
+Updated H2 unit metadata.
+Added H3 (footprint 'MountingHole:MountingHole_2.7mm_M2.5').
+Changed REF** reference designator to H3.
+Changed H3 value from MountingHole_2.7mm_M2.5 to MountingHole.
+Updated H3 symbol association from  to /765ed8dc-e81d-459d-926f-c557fdd61037.
+Updated H3 fields.
+Updated H3 sheetname to '/'.
+Updated H3 footprint filters to 'MountingHole*'.
+Removed H3 'exclude from BOM' fabrication attribute.
+Removed H3 'exclude from position files' fabrication attribute.
+Updated H3 unit metadata.
+Added H4 (footprint 'MountingHole:MountingHole_2.7mm_M2.5').
+Changed REF** reference designator to H4.
+Changed H4 value from MountingHole_2.7mm_M2.5 to MountingHole.
+Updated H4 symbol association from  to /71e83eb8-de07-4a07-9a97-cfd1f40da9b7.
+Updated H4 fields.
+Updated H4 sheetname to '/'.
+Updated H4 footprint filters to 'MountingHole*'.
+Removed H4 'exclude from BOM' fabrication attribute.
+Removed H4 'exclude from position files' fabrication attribute.
+Updated H4 unit metadata.
+Added H5 (footprint 'MountingHole:MountingHole_2.7mm_M2.5').
+Changed REF** reference designator to H5.
+Changed H5 value from MountingHole_2.7mm_M2.5 to MountingHole.
+Updated H5 symbol association from  to /8eabd7ab-928c-4c62-8654-b051853d5da7.
+Updated H5 fields.
+Updated H5 sheetname to '/'.
+Updated H5 footprint filters to 'MountingHole*'.
+Removed H5 'exclude from BOM' fabrication attribute.
+Removed H5 'exclude from position files' fabrication attribute.
+Updated H5 unit metadata.
+Added H6 (footprint 'MountingHole:MountingHole_2.7mm_M2.5').
+Changed REF** reference designator to H6.
+Changed H6 value from MountingHole_2.7mm_M2.5 to MountingHole.
+Updated H6 symbol association from  to /0e6bc4ef-4f9f-4d1a-a2d4-f200d34eecaf.
+Updated H6 fields.
+Updated H6 sheetname to '/'.
+Updated H6 footprint filters to 'MountingHole*'.
+Removed H6 'exclude from BOM' fabrication attribute.
+Removed H6 'exclude from position files' fabrication attribute.
+Updated H6 unit metadata.
+Added H7 (footprint 'MountingHole:MountingHole_2.7mm_M2.5').
+Changed REF** reference designator to H7.
+Changed H7 value from MountingHole_2.7mm_M2.5 to MountingHole.
+Updated H7 symbol association from  to /fb21ff8b-9ec8-4154-ad84-5b12bbb34837.
+Updated H7 fields.
+Updated H7 sheetname to '/'.
+Updated H7 footprint filters to 'MountingHole*'.
+Removed H7 'exclude from BOM' fabrication attribute.
+Removed H7 'exclude from position files' fabrication attribute.
+Updated H7 unit metadata.
+Added H8 (footprint 'MountingHole:MountingHole_2.7mm_M2.5').
+Changed REF** reference designator to H8.
+Changed H8 value from MountingHole_2.7mm_M2.5 to MountingHole.
+Updated H8 symbol association from  to /394fcd3b-30f8-4585-8011-c9684d1274cf.
+Updated H8 fields.
+Updated H8 sheetname to '/'.
+Updated H8 footprint filters to 'MountingHole*'.
+Removed H8 'exclude from BOM' fabrication attribute.
+Removed H8 'exclude from position files' fabrication attribute.
+Updated H8 unit metadata.
+Added J1 (footprint 'Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical').
+Changed REF** reference designator to J1.
+Changed J1 value from PinHeader_1x03_P2.54mm_Vertical to Conn_01x03.
+Updated J1 symbol association from  to /33e1ef96-3c7f-4f30-8d91-7f400c28a6f3.
+Updated J1 fields.
+Updated J1 sheetname to '/'.
+Updated J1 footprint filters to 'Connector*:*_1x??_*'.
+Connected J1 pin 2 to GND.
+Add net /GLOBAL_EN.
+Connected J1 pin 1 to /GLOBAL_EN.
+Add net /RUN_PG.
+Connected J1 pin 3 to /RUN_PG.
+Updated J1 unit metadata.
+Added J2 (footprint 'Connector_PinHeader_2.54mm:PinHeader_2x07_P2.54mm_Vertical').
+Changed REF** reference designator to J2.
+Changed J2 value from PinHeader_2x07_P2.54mm_Vertical to Conn_02x07_Odd_Even.
+Updated J2 symbol association from  to /32464ebb-9589-4171-9c49-4c454af43903.
+Updated J2 fields.
+Updated J2 sheetname to '/'.
+Updated J2 footprint filters to 'Connector*:*_2x??_*'.
+Add net /SYNC_OUT.
+Connected J2 pin 9 to /SYNC_OUT.
+Add net /SYNC_IN.
+Connected J2 pin 8 to /SYNC_IN.
+Connected J2 pin 10 to GND.
+Connected J2 pin 14 to /GLOBAL_EN.
+Add net /nRPIBOOT.
+Connected J2 pin 2 to /nRPIBOOT.
+Add net /EEPROM_nWP.
+Connected J2 pin 4 to /EEPROM_nWP.
+Add net Net-(J2-Pin_13).
+Connected J2 pin 13 to Net-(J2-Pin_13).
+Add net /TV_OUT.
+Connected J2 pin 11 to /TV_OUT.
+Add net /AIN0.
+Connected J2 pin 5 to /AIN0.
+Connected J2 pin 3 to GND.
+Connected J2 pin 12 to GND.
+Add net /AIN1.
+Connected J2 pin 6 to /AIN1.
+Connected J2 pin 1 to GND.
+Connected J2 pin 7 to GND.
+Updated J2 unit metadata.
+Added J3 (footprint 'Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical').
+Changed REF** reference designator to J3.
+Changed J3 value from PinHeader_1x03_P2.54mm_Vertical to Conn_01x03.
+Updated J3 symbol association from  to /24bd5216-fb42-4db4-b2fa-97f326c28ba9.
+Updated J3 fields.
+Updated J3 sheetname to '/'.
+Updated J3 footprint filters to 'Connector*:*_1x??_*'.
+Connected J3 pin 2 to GND.
+Add net /BT_nDis.
+Connected J3 pin 3 to /BT_nDis.
+Add net /WL_nDis.
+Connected J3 pin 1 to /WL_nDis.
+Updated J3 unit metadata.
+Added J4 (footprint 'CM4IO:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal').
+Changed HirsoeFH12-22S-05SH_1x22-1MP4 reference designator to J4.
+Updated J4 symbol association from  to /0c9197aa-5a72-4992-8e3a-a0fb146489b3.
+Updated J4 fields.
+Updated J4 sheetname to '/'.
+Updated J4 footprint filters to 'Connector*:*_1x??_*'.
+Connected J4 pin 10 to GND.
+Add net unconnected-(J4-Pin_18-Pad18).
+Connected J4 pin 18 to unconnected-(J4-Pin_18-Pad18).
+Add net unconnected-(J4-Pin_14-Pad14).
+Connected J4 pin 14 to unconnected-(J4-Pin_14-Pad14).
+Connected J4 pin 4 to GND.
+Add net /CAM0_D0_P.
+Connected J4 pin 3 to /CAM0_D0_P.
+Connected J4 pin 7 to GND.
+Add net unconnected-(J4-Pin_12-Pad12).
+Connected J4 pin 12 to unconnected-(J4-Pin_12-Pad12).
+Add net /CAM_GPIO.
+Connected J4 pin 17 to /CAM_GPIO.
+Connected J4 pin 22 to /+3.3v.
+Add net /SCL1.
+Connected J4 pin 20 to /SCL1.
+Add net unconnected-(J4-Pin_15-Pad15).
+Connected J4 pin 15 to unconnected-(J4-Pin_15-Pad15).
+Add net /CAM0_C_N.
+Connected J4 pin 8 to /CAM0_C_N.
+Add net unconnected-(J4-Pin_11-Pad11).
+Connected J4 pin 11 to unconnected-(J4-Pin_11-Pad11).
+Connected J4 pin 16 to GND.
+Connected J4 pin 13 to GND.
+Add net /CAM0_D1_P.
+Connected J4 pin 6 to /CAM0_D1_P.
+Connected J4 pin 1 to GND.
+Add net /CAM0_D1_N.
+Connected J4 pin 5 to /CAM0_D1_N.
+Add net /SDA1.
+Connected J4 pin 21 to /SDA1.
+Connected J4 pin 19 to GND.
+Add net /CAM0_C_P.
+Connected J4 pin 9 to /CAM0_C_P.
+Add net /CAM0_D0_N.
+Connected J4 pin 2 to /CAM0_D0_N.
+Updated J4 unit metadata.
+Added J5 (footprint 'CM4IO:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal').
+Changed HirsoeFH12-22S-05SH_1x22-1MP4 reference designator to J5.
+Updated J5 symbol association from  to /93846393-9399-4292-a144-38729883ffca.
+Updated J5 fields.
+Updated J5 sheetname to '/'.
+Updated J5 footprint filters to 'Connector*:*_1x??_*'.
+Connected J5 pin 16 to GND.
+Add net /CAM1_D1_P.
+Connected J5 pin 6 to /CAM1_D1_P.
+Connected J5 pin 19 to GND.
+Add net unconnected-(J5-Pin_18-Pad18).
+Connected J5 pin 18 to unconnected-(J5-Pin_18-Pad18).
+Add net /CAM1_D0_N.
+Connected J5 pin 2 to /CAM1_D0_N.
+Add net /SDA0.
+Connected J5 pin 21 to /SDA0.
+Add net /CAM1_D0_P.
+Connected J5 pin 3 to /CAM1_D0_P.
+Connected J5 pin 13 to GND.
+Add net /CAM1_D3_N.
+Connected J5 pin 14 to /CAM1_D3_N.
+Add net /SCL0.
+Connected J5 pin 20 to /SCL0.
+Connected J5 pin 17 to /CAM_GPIO.
+Connected J5 pin 1 to GND.
+Add net /CAM1_C_N.
+Connected J5 pin 8 to /CAM1_C_N.
+Connected J5 pin 10 to GND.
+Add net /CAM1_C_P.
+Connected J5 pin 9 to /CAM1_C_P.
+Add net /CAM1_D3_P.
+Connected J5 pin 15 to /CAM1_D3_P.
+Connected J5 pin 4 to GND.
+Add net /CAM1_D2_P.
+Connected J5 pin 12 to /CAM1_D2_P.
+Add net /CAM1_D2_N.
+Connected J5 pin 11 to /CAM1_D2_N.
+Connected J5 pin 22 to /+3.3v.
+Connected J5 pin 7 to GND.
+Add net /CAM1_D1_N.
+Connected J5 pin 5 to /CAM1_D1_N.
+Updated J5 unit metadata.
+Added J6 (footprint 'Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical').
+Changed REF** reference designator to J6.
+Changed J6 value from PinHeader_2x02_P2.54mm_Vertical to THD-02-R.
+Updated J6 symbol association from  to /d95e5a2c-7559-4755-928f-c9bc81f1ac22.
+Updated J6 fields.
+Updated J6 sheetname to '/'.
+Updated J6 footprint filters to 'Connector*:*_2x??_*'.
+Connected J6 pin 4 to /SDA1.
+Add net /ID_SC.
+Connected J6 pin 1 to /ID_SC.
+Connected J6 pin 2 to /SCL1.
+Add net /ID_SD.
+Connected J6 pin 3 to /ID_SD.
+Updated J6 unit metadata.
+Added J7 (footprint 'CM4IO:SDCARD_MOLEX_503398-1892').
+Changed REF** reference designator to J7.
+Changed J7 value from SDCARD_MOLEX_503398-1892 to Micro_SD_Card_Det.
+Updated J7 symbol association from  to /42084293-b18c-4223-8914-3758d5875e0f.
+Updated J7 fields.
+Updated J7 sheetname to '/'.
+Updated J7 footprint filters to 'microSD*'.
+Add net /SD_CLK.
+Connected J7 pin 5 to /SD_CLK.
+Connected J7 pin 11 to GND.
+Add net Net-(J7-DET_A).
+Connected J7 pin 10 to Net-(J7-DET_A).
+Connected J7 pin 4 to /SD_PWR.
+Add net Net-(J7-DET_B).
+Connected J7 pin 9 to Net-(J7-DET_B).
+Connected J7 pin 11 to GND.
+Add net /SD_DAT0.
+Connected J7 pin 7 to /SD_DAT0.
+Add net /SD_DAT3.
+Connected J7 pin 2 to /SD_DAT3.
+Add net /SD_CMD.
+Connected J7 pin 3 to /SD_CMD.
+Add net /SD_DAT1.
+Connected J7 pin 8 to /SD_DAT1.
+Connected J7 pin 6 to GND.
+Add net /SD_DAT2.
+Connected J7 pin 1 to /SD_DAT2.
+Connected J7 pin 11 to GND.
+Connected J7 pin 11 to GND.
+Updated J7 unit metadata.
+Added J8 (footprint 'Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical').
+Changed REF** reference designator to J8.
+Changed J8 value from PinHeader_2x20_P2.54mm_Vertical to THD-20-R.
+Updated J8 symbol association from  to /6a4cbc19-8876-4c5f-a229-54cb2988fd81.
+Updated J8 fields.
+Updated J8 sheetname to '/'.
+Updated J8 footprint filters to 'Connector*:*_2x??_*'.
+Add net /GPIO25.
+Connected J8 pin 22 to /GPIO25.
+Connected J8 pin 9 to GND.
+Add net /GPIO11.
+Connected J8 pin 23 to /GPIO11.
+Add net /GPIO12.
+Connected J8 pin 32 to /GPIO12.
+Add net /GPIO6.
+Connected J8 pin 31 to /GPIO6.
+Connected J8 pin 27 to /ID_SD.
+Add net /GPIO24.
+Connected J8 pin 18 to /GPIO24.
+Add net /GPIO19.
+Connected J8 pin 35 to /GPIO19.
+Add net /GPIO7.
+Connected J8 pin 26 to /GPIO7.
+Add net /GPIO17.
+Connected J8 pin 11 to /GPIO17.
+Add net /GPIO5.
+Connected J8 pin 29 to /GPIO5.
+Add net /GPIO20.
+Connected J8 pin 38 to /GPIO20.
+Connected J8 pin 25 to GND.
+Connected J8 pin 14 to GND.
+Connected J8 pin 1 to /+3.3v.
+Add net /GPIO27.
+Connected J8 pin 13 to /GPIO27.
+Add net /GPIO8.
+Connected J8 pin 24 to /GPIO8.
+Connected J8 pin 4 to /+5v.
+Add net /GPIO26.
+Connected J8 pin 37 to /GPIO26.
+Connected J8 pin 39 to GND.
+Connected J8 pin 28 to /ID_SC.
+Add net /GPIO13.
+Connected J8 pin 33 to /GPIO13.
+Connected J8 pin 6 to GND.
+Add net /GPIO10.
+Connected J8 pin 19 to /GPIO10.
+Add net /GPIO15.
+Connected J8 pin 10 to /GPIO15.
+Add net /GPIO16.
+Connected J8 pin 36 to /GPIO16.
+Add net /GPIO18.
+Connected J8 pin 12 to /GPIO18.
+Add net /GPIO14.
+Connected J8 pin 8 to /GPIO14.
+Add net /GPIO23.
+Connected J8 pin 16 to /GPIO23.
+Connected J8 pin 2 to /+5v.
+Add net /GPIO3.
+Connected J8 pin 5 to /GPIO3.
+Connected J8 pin 30 to GND.
+Add net /GPIO9.
+Connected J8 pin 21 to /GPIO9.
+Connected J8 pin 20 to GND.
+Add net /GPIO22.
+Connected J8 pin 15 to /GPIO22.
+Add net /GPIO4.
+Connected J8 pin 7 to /GPIO4.
+Add net /GPIO2.
+Connected J8 pin 3 to /GPIO2.
+Add net /GPIO21.
+Connected J8 pin 40 to /GPIO21.
+Connected J8 pin 34 to GND.
+Connected J8 pin 17 to /+3.3v.
+Updated J8 unit metadata.
+Added J9 (footprint 'Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical').
+Changed REF** reference designator to J9.
+Changed J9 value from PinHeader_2x02_P2.54mm_Vertical to THD-02-R.
+Updated J9 symbol association from  to /ad0f4045-f0b4-4004-a616-9bd0c49ae81a.
+Updated J9 fields.
+Updated J9 sheetname to '/'.
+Updated J9 footprint filters to 'Connector*:*_2x??_*'.
+Add net /TR3_TAP.
+Connected J9 pin 4 to /TR3_TAP.
+Add net /TR0_TAP.
+Connected J9 pin 3 to /TR0_TAP.
+Add net /TR1_TAP.
+Connected J9 pin 1 to /TR1_TAP.
+Add net /TR2_TAP.
+Connected J9 pin 2 to /TR2_TAP.
+Updated J9 unit metadata.
+Added J10 (footprint 'CM4IO:EDAC 690-019-298-412').
+Changed EDAC 690-019-298-412 reference designator to J10.
+Changed J10 value from VAL** to 690-019-298-412.
+Updated J10 symbol association from  to /19cddb16-9f12-490e-8e8e-855899943b0b.
+Updated J10 fields.
+Updated J10 sheetname to '/'.
+Updated J10 footprint filters to 'HDMI*A*'.
+Add net /HDMI1_SDA.
+Connected J10 pin 16 to /HDMI1_SDA.
+Connected J10 pin 2 to GND.
+Add net /HDMI1_CK_P.
+Connected J10 pin 10 to /HDMI1_CK_P.
+Connected J10 pin 11 to GND.
+Add net /HDMI1_D0_N.
+Connected J10 pin 9 to /HDMI1_D0_N.
+Connected J10 pin SH4 to GND.
+Connected J10 pin SH2 to GND.
+Connected J10 pin 17 to GND.
+Add net /HDMI1_CEC.
+Connected J10 pin 13 to /HDMI1_CEC.
+Add net /HDMI1_CK_N.
+Connected J10 pin 12 to /HDMI1_CK_N.
+Connected J10 pin 5 to GND.
+Add net /HDMI1_D1_P.
+Connected J10 pin 4 to /HDMI1_D1_P.
+Connected J10 pin 18 to /HDMI_5v.
+Add net /HDMI1_D2_P.
+Connected J10 pin 1 to /HDMI1_D2_P.
+Add net unconnected-(J10-UTILITY/HEAC+-Pad14).
+Connected J10 pin 14 to unconnected-(J10-UTILITY/HEAC+-Pad14).
+Add net /HDMI1_HOTPLUG.
+Connected J10 pin 19 to /HDMI1_HOTPLUG.
+Add net /HDMI1_SCL.
+Connected J10 pin 15 to /HDMI1_SCL.
+Add net /HDMI1_D0_P.
+Connected J10 pin 7 to /HDMI1_D0_P.
+Add net /HDMI1_D1_N.
+Connected J10 pin 6 to /HDMI1_D1_N.
+Add net /HDMI1_D2_N.
+Connected J10 pin 3 to /HDMI1_D2_N.
+Connected J10 pin SH3 to GND.
+Connected J10 pin SH1 to GND.
+Connected J10 pin 8 to GND.
+Updated J10 unit metadata.
+Added J11 (footprint 'CM4IO:USB_Micro-B_EDAC_UCON00686').
+Changed REF** reference designator to J11.
+Changed J11 value from USB_Micro-B_EDAC_UCON00686 to USB_OTG.
+Updated J11 symbol association from  to /4a14dd10-4f06-497b-8d82-ceee5fb8b8b3.
+Updated J11 fields.
+Updated J11 sheetname to '/'.
+Updated J11 footprint filters to 'USB*'.
+Connected J11 pin 6 to GND.
+Connected J11 pin 6 to GND.
+Connected J11 pin 6 to GND.
+Add net Net-(J11-VBUS).
+Connected J11 pin 1 to Net-(J11-VBUS).
+Add net unconnected-(J11-ID-Pad4).
+Connected J11 pin 4 to unconnected-(J11-ID-Pad4).
+Connected J11 pin 5 to GND.
+Add net /USBD_P.
+Connected J11 pin 3 to /USBD_P.
+Connected J11 pin 6 to GND.
+Connected J11 pin 6 to GND.
+Connected J11 pin 6 to GND.
+Connected J11 pin 6 to GND.
+Add net /USBD_N.
+Connected J11 pin 2 to /USBD_N.
+Connected J11 pin 6 to GND.
+Connected J11 pin 6 to GND.
+Connected J11 pin 6 to GND.
+Connected J11 pin 6 to GND.
+Connected J11 pin 6 to GND.
+Updated J11 unit metadata.
+Added J12 (footprint 'CM4IO:PCIex1-36').
+Changed REF** reference designator to J12.
+Changed J12 value from PCIex1-36 to 10018783-11200TLF.
+Updated J12 symbol association from  to /d48057e6-f640-4f69-b132-06d132e10154.
+Updated J12 fields.
+Updated J12 sheetname to '/'.
+Add net /PCIE_TX_P.
+Connected J12 pin B15 to /PCIE_TX_P.
+Connected J12 pin B9 to /+3.3v.
+Add net /PCIE_nRST.
+Connected J12 pin A11 to /PCIE_nRST.
+Add net /PCIE_TX_N.
+Connected J12 pin B14 to /PCIE_TX_N.
+Connected J12 pin B7 to GND.
+Add net /PCIE_CLK_nREQ.
+Connected J12 pin B12 to /PCIE_CLK_nREQ.
+Add net unconnected-(J12-nPRSNT1-PadA1).
+Connected J12 pin A1 to unconnected-(J12-nPRSNT1-PadA1).
+Connected J12 pin B16 to GND.
+Connected J12 pin A8 to /+3.3v.
+Connected J12 pin B13 to GND.
+Add net unconnected-(J12-TD0-PadA7).
+Connected J12 pin A7 to unconnected-(J12-TD0-PadA7).
+Connected J12 pin B10 to /+3.3v.
+Connected J12 pin B8 to /+3.3v.
+Add net unconnected-(J12-SMCLK-PadB5).
+Connected J12 pin B5 to unconnected-(J12-SMCLK-PadB5).
+Connected J12 pin A4 to GND.
+Add net /PCIE_CLK_P.
+Connected J12 pin A13 to /PCIE_CLK_P.
+Connected J12 pin A3 to /+12v.
+Connected J12 pin A6 to /+3.3v.
+Connected J12 pin B4 to GND.
+Connected J12 pin B3 to /+12v.
+Add net unconnected-(J12-SMDAT-PadB6).
+Connected J12 pin B6 to unconnected-(J12-SMDAT-PadB6).
+Add net unconnected-(J12-nPRSNT2-PadB17).
+Connected J12 pin B17 to unconnected-(J12-nPRSNT2-PadB17).
+Connected J12 pin A12 to GND.
+Connected J12 pin B18 to GND.
+Add net /PCIE_RX_P.
+Connected J12 pin A17 to /PCIE_RX_P.
+Connected J12 pin B2 to /+12v.
+Connected J12 pin A5 to /+3.3v.
+Connected J12 pin A10 to /+3.3v.
+Add net /PCIE_CLK_N.
+Connected J12 pin A14 to /PCIE_CLK_N.
+Add net /PCIE_RX_N.
+Connected J12 pin A16 to /PCIE_RX_N.
+Connected J12 pin B1 to /+12v.
+Connected J12 pin A9 to /+3.3v.
+Connected J12 pin A15 to GND.
+Connected J12 pin A2 to /+12v.
+Add net unconnected-(J12-nWAKE-PadB11).
+Connected J12 pin B11 to unconnected-(J12-nWAKE-PadB11).
+Connected J12 pin A18 to GND.
+Updated J12 unit metadata.
+Added J13 (footprint 'CM4IO:MOLEX_USB_67298-4090').
+Changed MOLEX_67298-4090 reference designator to J13.
+Changed J13 value from VAL** to 690-008-221-904.
+Updated J13 symbol association from  to /9ee9f49f-fc6c-4ed1-a2c7-9ed79dcf4e7e.
+Updated J13 fields.
+Updated J13 sheetname to '/'.
+Add net /HD2_P.
+Connected J13 pin 7 to /HD2_P.
+Connected J13 pin MT2 to GND.
+Add net /VBUS.
+Connected J13 pin 5 to /VBUS.
+Connected J13 pin 4 to GND.
+Add net /HD1_N.
+Connected J13 pin 2 to /HD1_N.
+Connected J13 pin MT4 to GND.
+Connected J13 pin MT3 to GND.
+Connected J13 pin 1 to /VBUS.
+Add net /HD1_P.
+Connected J13 pin 3 to /HD1_P.
+Add net /HD2_N.
+Connected J13 pin 6 to /HD2_N.
+Connected J13 pin MT1 to GND.
+Connected J13 pin 8 to GND.
+Updated J13 unit metadata.
+Added J14 (footprint 'Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical').
+Changed REF** reference designator to J14.
+Changed J14 value from PinHeader_2x05_P2.54mm_Vertical to Conn_02x05_Odd_Even.
+Updated J14 symbol association from  to /2acbb4b7-8749-402f-a072-1038d05508a1.
+Updated J14 fields.
+Updated J14 sheetname to '/'.
+Updated J14 footprint filters to 'Connector*:*_2x??_*'.
+Add net unconnected-(J14-Pin_9-Pad9).
+Connected J14 pin 9 to unconnected-(J14-Pin_9-Pad9).
+Connected J14 pin 2 to /VBUS.
+Connected J14 pin 8 to GND.
+Add net /HD3_N.
+Connected J14 pin 3 to /HD3_N.
+Add net /HD3_P.
+Connected J14 pin 5 to /HD3_P.
+Add net /HD4_N.
+Connected J14 pin 4 to /HD4_N.
+Connected J14 pin 7 to GND.
+Add net unconnected-(J14-Pin_10-Pad10).
+Connected J14 pin 10 to unconnected-(J14-Pin_10-Pad10).
+Connected J14 pin 1 to /VBUS.
+Add net /HD4_P.
+Connected J14 pin 6 to /HD4_P.
+Updated J14 unit metadata.
+Added J15 (footprint 'CM4IO:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal').
+Changed HirsoeFH12-22S-05SH_1x22-1MP4 reference designator to J15.
+Updated J15 symbol association from  to /285a453c-d672-4883-b595-156f0057b743.
+Updated J15 fields.
+Updated J15 sheetname to '/'.
+Updated J15 footprint filters to 'Connector*:*_1x??_*'.
+Add net /DSI0_C_P.
+Connected J15 pin 9 to /DSI0_C_P.
+Connected J15 pin 13 to GND.
+Add net /DSI0_C_N.
+Connected J15 pin 8 to /DSI0_C_N.
+Add net unconnected-(J15-Pin_12-Pad12).
+Connected J15 pin 12 to unconnected-(J15-Pin_12-Pad12).
+Add net unconnected-(J15-Pin_15-Pad15).
+Connected J15 pin 15 to unconnected-(J15-Pin_15-Pad15).
+Connected J15 pin 16 to GND.
+Connected J15 pin 7 to GND.
+Add net unconnected-(J15-Pin_11-Pad11).
+Connected J15 pin 11 to unconnected-(J15-Pin_11-Pad11).
+Add net /DSI0_D1_P.
+Connected J15 pin 6 to /DSI0_D1_P.
+Add net /DSI0_D0_P.
+Connected J15 pin 3 to /DSI0_D0_P.
+Connected J15 pin 20 to /SCL1.
+Connected J15 pin 21 to /SDA1.
+Connected J15 pin 4 to GND.
+Add net unconnected-(J15-Pin_14-Pad14).
+Connected J15 pin 14 to unconnected-(J15-Pin_14-Pad14).
+Connected J15 pin 1 to GND.
+Connected J15 pin 10 to GND.
+Connected J15 pin 19 to GND.
+Add net unconnected-(J15-Pin_17-Pad17).
+Connected J15 pin 17 to unconnected-(J15-Pin_17-Pad17).
+Add net /DSI0_D0_N.
+Connected J15 pin 2 to /DSI0_D0_N.
+Add net unconnected-(J15-Pin_18-Pad18).
+Connected J15 pin 18 to unconnected-(J15-Pin_18-Pad18).
+Connected J15 pin 22 to /+3.3v.
+Add net /DSI0_D1_N.
+Connected J15 pin 5 to /DSI0_D1_N.
+Updated J15 unit metadata.
+Added J16 (footprint 'CM4IO:Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal').
+Changed HirsoeFH12-22S-05SH_1x22-1MP4 reference designator to J16.
+Updated J16 symbol association from  to /ddf2fa93-c5d5-408a-86da-a26a0e009bd8.
+Updated J16 fields.
+Updated J16 sheetname to '/'.
+Updated J16 footprint filters to 'Connector*:*_1x??_*'.
+Add net /DSI1_D1_N.
+Connected J16 pin 5 to /DSI1_D1_N.
+Add net unconnected-(J16-Pin_18-Pad18).
+Connected J16 pin 18 to unconnected-(J16-Pin_18-Pad18).
+Connected J16 pin 7 to GND.
+Connected J16 pin 20 to /SCL0.
+Add net unconnected-(J16-Pin_17-Pad17).
+Connected J16 pin 17 to unconnected-(J16-Pin_17-Pad17).
+Connected J16 pin 13 to GND.
+Add net /DSI1_D1_P.
+Connected J16 pin 6 to /DSI1_D1_P.
+Add net /DSI1_D2_N.
+Connected J16 pin 11 to /DSI1_D2_N.
+Add net /DSI1_C_N.
+Connected J16 pin 8 to /DSI1_C_N.
+Connected J16 pin 4 to GND.
+Connected J16 pin 22 to /+3.3v.
+Add net /DSI1_D3_P.
+Connected J16 pin 15 to /DSI1_D3_P.
+Connected J16 pin 1 to GND.
+Add net /DSI1_D0_P.
+Connected J16 pin 3 to /DSI1_D0_P.
+Add net /DSI1_D0_N.
+Connected J16 pin 2 to /DSI1_D0_N.
+Connected J16 pin 21 to /SDA0.
+Connected J16 pin 19 to GND.
+Connected J16 pin 10 to GND.
+Connected J16 pin 16 to GND.
+Add net /DSI1_D2_P.
+Connected J16 pin 12 to /DSI1_D2_P.
+Add net /DSI1_C_P.
+Connected J16 pin 9 to /DSI1_C_P.
+Add net /DSI1_D3_N.
+Connected J16 pin 14 to /DSI1_D3_N.
+Updated J16 unit metadata.
+Added J17 (footprint 'Connector:FanPinHeader_1x04_P2.54mm_Vertical').
+Changed REF** reference designator to J17.
+Changed J17 value from FanPinHeader_1x04_P2.54mm_Vertical to Molex 470531000.
+Updated J17 symbol association from  to /dbd24043-ee81-4b6b-b832-d80b1ee588b5.
+Updated J17 fields.
+Updated J17 sheetname to '/'.
+Updated J17 footprint filters to 'Connector*:*_1x??_*'.
+Connected J17 pin 1 to GND.
+Connected J17 pin 2 to /+12v.
+Add net Net-(J17-Pin_4).
+Connected J17 pin 4 to Net-(J17-Pin_4).
+Add net Net-(J17-Pin_3).
+Connected J17 pin 3 to Net-(J17-Pin_3).
+Updated J17 unit metadata.
+Added J19 (footprint 'CM4IO:BarrelJack_Horizontal').
+Updated J19 symbol association from  to /62713fc9-5aa5-490e-9319-59427937cf8c.
+Updated J19 fields.
+Updated J19 sheetname to '/'.
+Updated J19 footprint filters to 'BarrelJack*'.
+Connected J19 pin 1 to Net-(Q1-D).
+Connected J19 pin 3 to GND.
+Connected J19 pin 2 to GND.
+Updated J19 unit metadata.
+Added J20 (footprint 'Connector_PinHeader_1.00mm:PinHeader_1x04_P1.00mm_Horizontal').
+Changed REF** reference designator to J20.
+Changed J20 value from PinHeader_1x04_P1.00mm_Horizontal to AMP171826-4.
+Updated J20 symbol association from  to /b4fe6f54-18cc-45f0-84c7-1c63303b0192.
+Updated J20 fields.
+Updated J20 sheetname to '/'.
+Updated J20 footprint filters to 'Connector*:*_1x??_*'.
+Connected J20 pin 1 to /+12v.
+Connected J20 pin 2 to GND.
+Connected J20 pin 3 to GND.
+Connected J20 pin 4 to /+5v.
+Updated J20 unit metadata.
+Added J22 (footprint 'CM4IO:EDAC 690-019-298-412').
+Changed EDAC 690-019-298-412 reference designator to J22.
+Changed J22 value from VAL** to 690-019-298-412.
+Updated J22 symbol association from  to /a1e6f207-4229-46de-bb24-183b02f13255.
+Updated J22 fields.
+Updated J22 sheetname to '/'.
+Updated J22 footprint filters to 'HDMI*A*'.
+Connected J22 pin 11 to GND.
+Add net /HDMI0_CK_P.
+Connected J22 pin 10 to /HDMI0_CK_P.
+Add net /HDMI0_CK_N.
+Connected J22 pin 12 to /HDMI0_CK_N.
+Connected J22 pin 2 to GND.
+Connected J22 pin SH2 to GND.
+Connected J22 pin 8 to GND.
+Connected J22 pin SH3 to GND.
+Add net /HDMI0_D0_N.
+Connected J22 pin 9 to /HDMI0_D0_N.
+Connected J22 pin SH4 to GND.
+Add net /HDMI0_SCL.
+Connected J22 pin 15 to /HDMI0_SCL.
+Add net /HDMI0_D1_P.
+Connected J22 pin 4 to /HDMI0_D1_P.
+Add net /HDMI0_SDA.
+Connected J22 pin 16 to /HDMI0_SDA.
+Connected J22 pin 17 to GND.
+Add net /HDMI0_D0_P.
+Connected J22 pin 7 to /HDMI0_D0_P.
+Add net /HDMI0_D2_N.
+Connected J22 pin 3 to /HDMI0_D2_N.
+Add net /HDMI0_D1_N.
+Connected J22 pin 6 to /HDMI0_D1_N.
+Add net unconnected-(J22-UTILITY/HEAC+-Pad14).
+Connected J22 pin 14 to unconnected-(J22-UTILITY/HEAC+-Pad14).
+Connected J22 pin 5 to GND.
+Add net /HDMI0_D2_P.
+Connected J22 pin 1 to /HDMI0_D2_P.
+Connected J22 pin 18 to /HDMI_5v.
+Add net /HDMI0_CEC.
+Connected J22 pin 13 to /HDMI0_CEC.
+Connected J22 pin SH1 to GND.
+Add net /HDMI0_HOTPLUG.
+Connected J22 pin 19 to /HDMI0_HOTPLUG.
+Updated J22 unit metadata.
+Added BT1 (footprint 'Battery:BatteryHolder_Keystone_3034_1x20mm').
+Added L3 (footprint 'Inductor_SMD:L_Bourns_SRN6045TA').
+Changed REF** reference designator to L3.
+Changed L3 value from L_Bourns_SRN6045TA to SRN6045TA-3R3Y.
+Updated L3 symbol association from  to /a8ee89b9-9a91-42a2-99e3-96482bf9a8d2.
+Updated L3 fields.
+Updated L3 sheetname to '/'.
+Add net Net-(U15-SW).
+Connected L3 pin 1 to Net-(U15-SW).
+Connected L3 pin 2 to /+3.3v.
+Updated L3 unit metadata.
+Changed REF** reference designator to BT1.
+Added L5 (footprint 'Inductor_SMD:L_Bourns_SRN6045TA').
+Changed REF** reference designator to L5.
+Changed L5 value from L_Bourns_SRN6045TA to SRN6045TA-3R3Y.
+Updated L5 symbol association from  to /a4bf1c5c-e20f-40c6-92dd-fcc1bb15b1f7.
+Updated L5 fields.
+Updated L5 sheetname to '/'.
+Add net Net-(U16-SW).
+Connected L5 pin 1 to Net-(U16-SW).
+Connected L5 pin 2 to /+5v.
+Updated L5 unit metadata.
+Changed BT1 value from BatteryHolder_Keystone_3034_1x20mm to Battery_Cell.
+Added Module1 (footprint 'CM4IO:Raspberry-Pi-4-Compute-Module').
+Changed REF** reference designator to Module1.
+Changed Module1 value from Raspberry-Pi-4-Compute-Module to ComputeModule4.
+Updated Module1 symbol association from  to /bdcd73ff-b424-401f-bd81-a820dcb5a65b.
+Updated Module1 fields.
+Updated Module1 sheetname to '/'.
+Connected Module1 pin 63 to /SD_DAT0.
+Connected Module1 pin 160 to /HDMI1_D0_N.
+Connected Module1 pin 124 to /PCIE_TX_N.
+Connected Module1 pin 122 to /PCIE_TX_P.
+Connected Module1 pin 109 to /PCIE_nRST.
+Connected Module1 pin 154 to /HDMI1_D1_N.
+Connected Module1 pin 89 to /WL_nDis.
+Connected Module1 pin 170 to /HDMI0_D2_P.
+Connected Module1 pin 121 to /CAM1_D1_N.
+Connected Module1 pin 80 to /SCL0.
+Connected Module1 pin 153 to /HDMI0_HOTPLUG.
+Connected Module1 pin 134 to /CAM0_D1_N.
+Connected Module1 pin 188 to /HDMI0_CK_P.
+Connected Module1 pin 126 to GND.
+Connected Module1 pin 152 to /HDMI1_D1_P.
+Connected Module1 pin 33 to GND.
+Connected Module1 pin 93 to /nRPIBOOT.
+Connected Module1 pin 29 to /GPIO16.
+Add net /nPWR_LED.
+Connected Module1 pin 95 to /nPWR_LED.
+Connected Module1 pin 119 to GND.
+Add net /TRD1_P.
+Connected Module1 pin 4 to /TRD1_P.
+Connected Module1 pin 167 to GND.
+Connected Module1 pin 194 to /DSI1_D3_N.
+Connected Module1 pin 107 to GND.
+Connected Module1 pin 198 to GND.
+Connected Module1 pin 85 to /+5v.
+Connected Module1 pin 156 to GND.
+Connected Module1 pin 180 to GND.
+Connected Module1 pin 191 to GND.
+Connected Module1 pin 59 to GND.
+Connected Module1 pin 128 to /CAM0_D0_N.
+Connected Module1 pin 148 to /HDMI1_D2_N.
+Connected Module1 pin 149 to /HDMI1_CEC.
+Connected Module1 pin 69 to /SD_DAT2.
+Connected Module1 pin 141 to /CAM1_D3_P.
+Add net /ETH_LEDG.
+Connected Module1 pin 17 to /ETH_LEDG.
+Connected Module1 pin 46 to /GPIO22.
+Add net /TRD2_P.
+Connected Module1 pin 11 to /TRD2_P.
+Connected Module1 pin 54 to /GPIO4.
+Add net /TRD3_P.
+Connected Module1 pin 3 to /TRD3_P.
+Connected Module1 pin 1 to GND.
+Connected Module1 pin 36 to /ID_SD.
+Connected Module1 pin 143 to /HDMI1_HOTPLUG.
+Connected Module1 pin 102 to /PCIE_CLK_nREQ.
+Connected Module1 pin 65 to GND.
+Connected Module1 pin 47 to /GPIO23.
+Add net unconnected-(Module1B-Reserved-Pad104).
+Connected Module1 pin 104 to unconnected-(Module1B-Reserved-Pad104).
+Connected Module1 pin 157 to /DSI0_D0_N.
+Connected Module1 pin 196 to /DSI1_D3_P.
+Connected Module1 pin 192 to GND.
+Connected Module1 pin 110 to /PCIE_CLK_P.
+Add net /USBOTG_ID.
+Connected Module1 pin 101 to /USBOTG_ID.
+Connected Module1 pin 71 to GND.
+Connected Module1 pin 81 to /+5v.
+Connected Module1 pin 113 to GND.
+Connected Module1 pin 28 to /GPIO13.
+Connected Module1 pin 144 to GND.
+Connected Module1 pin 142 to /CAM0_C_P.
+Add net /SD_PWR_ON.
+Connected Module1 pin 75 to /SD_PWR_ON.
+Add net unconnected-(Module1A-SD_VDD_Override-Pad73).
+Connected Module1 pin 73 to unconnected-(Module1A-SD_VDD_Override-Pad73).
+Add net unconnected-(Module1A-SD_DAT4-Pad68).
+Connected Module1 pin 68 to unconnected-(Module1A-SD_DAT4-Pad68).
+Add net /GPIO_VREF.
+Connected Module1 pin 78 to /GPIO_VREF.
+Connected Module1 pin 127 to /CAM1_C_N.
+Connected Module1 pin 174 to GND.
+Connected Module1 pin 173 to GND.
+Connected Module1 pin 22 to GND.
+Connected Module1 pin 120 to GND.
+Add net /+1.8v.
+Connected Module1 pin 90 to /+1.8v.
+Connected Module1 pin 162 to GND.
+Connected Module1 pin 168 to GND.
+Connected Module1 pin 139 to /CAM1_D3_N.
+Connected Module1 pin 159 to /DSI0_D0_P.
+Connected Module1 pin 117 to /CAM1_D0_P.
+Connected Module1 pin 20 to /EEPROM_nWP.
+Connected Module1 pin 66 to GND.
+Connected Module1 pin 114 to GND.
+Connected Module1 pin 169 to /DSI0_C_N.
+Connected Module1 pin 108 to GND.
+Connected Module1 pin 48 to /GPIO27.
+Connected Module1 pin 140 to /CAM0_C_N.
+Connected Module1 pin 57 to /SD_CLK.
+Add net /TRD3_N.
+Connected Module1 pin 5 to /TRD3_N.
+Add net /Reserved.
+Connected Module1 pin 76 to /Reserved.
+Connected Module1 pin 176 to /HDMI0_D1_P.
+Connected Module1 pin 25 to /GPIO21.
+Connected Module1 pin 82 to /SDA0.
+Connected Module1 pin 31 to /GPIO12.
+Connected Module1 pin 146 to /HDMI1_D2_P.
+Connected Module1 pin 53 to GND.
+Add net /USB2_P.
+Connected Module1 pin 105 to /USB2_P.
+Connected Module1 pin 179 to GND.
+Connected Module1 pin 45 to /GPIO24.
+Connected Module1 pin 136 to /CAM0_D1_P.
+Connected Module1 pin 118 to /PCIE_RX_N.
+Add net /ETH_LEDY.
+Connected Module1 pin 15 to /ETH_LEDY.
+Connected Module1 pin 135 to /CAM1_D2_P.
+Connected Module1 pin 2 to GND.
+Connected Module1 pin 177 to /DSI1_D0_P.
+Connected Module1 pin 56 to /GPIO3.
+Connected Module1 pin 42 to GND.
+Add net /nEXTRST.
+Connected Module1 pin 100 to /nEXTRST.
+Connected Module1 pin 195 to /DSI1_D2_P.
+Connected Module1 pin 23 to GND.
+Connected Module1 pin 38 to /GPIO11.
+Connected Module1 pin 129 to /CAM1_C_P.
+Connected Module1 pin 189 to /DSI1_C_P.
+Connected Module1 pin 150 to GND.
+Connected Module1 pin 13 to GND.
+Connected Module1 pin 52 to GND.
+Connected Module1 pin 39 to /GPIO8.
+Connected Module1 pin 186 to GND.
+Connected Module1 pin 61 to /SD_DAT3.
+Add net unconnected-(Module1A-SD_DAT6-Pad72).
+Connected Module1 pin 72 to unconnected-(Module1A-SD_DAT6-Pad72).
+Connected Module1 pin 58 to /GPIO2.
+Add net /TRD2_N.
+Connected Module1 pin 9 to /TRD2_N.
+Connected Module1 pin 40 to /GPIO9.
+Connected Module1 pin 18 to /SYNC_OUT.
+Connected Module1 pin 87 to /+5v.
+Connected Module1 pin 190 to /HDMI0_CK_N.
+Connected Module1 pin 84 to /+3.3v.
+Connected Module1 pin 14 to GND.
+Connected Module1 pin 178 to /HDMI0_D1_N.
+Connected Module1 pin 67 to /SD_DAT1.
+Connected Module1 pin 99 to /GLOBAL_EN.
+Connected Module1 pin 123 to /CAM1_D1_P.
+Connected Module1 pin 187 to /DSI1_C_N.
+Connected Module1 pin 171 to /DSI0_C_P.
+Add net unconnected-(Module1A-SD_DAT5-Pad64).
+Connected Module1 pin 64 to unconnected-(Module1A-SD_DAT5-Pad64).
+Connected Module1 pin 97 to /CAM_GPIO.
+Add net /TRD0_N.
+Connected Module1 pin 10 to /TRD0_N.
+Connected Module1 pin 145 to /HDMI1_SDA.
+Connected Module1 pin 91 to /BT_nDis.
+Connected Module1 pin 35 to /ID_SC.
+Connected Module1 pin 88 to /+1.8v.
+Add net unconnected-(Module1A-SD_DAT7-Pad70).
+Connected Module1 pin 70 to unconnected-(Module1A-SD_DAT7-Pad70).
+Connected Module1 pin 137 to GND.
+Connected Module1 pin 27 to /GPIO20.
+Add net /USB2_N.
+Connected Module1 pin 103 to /USB2_N.
+Connected Module1 pin 7 to GND.
+Connected Module1 pin 26 to /GPIO19.
+Connected Module1 pin 115 to /CAM1_D0_N.
+Connected Module1 pin 86 to /+3.3v.
+Connected Module1 pin 158 to /HDMI1_D0_P.
+Connected Module1 pin 175 to /DSI1_D0_N.
+Add net /TRD0_P.
+Connected Module1 pin 12 to /TRD0_P.
+Connected Module1 pin 133 to /CAM1_D2_N.
+Connected Module1 pin 112 to /PCIE_CLK_N.
+Connected Module1 pin 200 to /HDMI0_SCL.
+Connected Module1 pin 96 to /AIN0.
+Connected Module1 pin 79 to /+5v.
+Connected Module1 pin 184 to /HDMI0_D0_N.
+Connected Module1 pin 62 to /SD_CMD.
+Add net Net-(Module1A-PI_nLED_Activity).
+Connected Module1 pin 21 to Net-(Module1A-PI_nLED_Activity).
+Connected Module1 pin 43 to GND.
+Connected Module1 pin 166 to /HDMI1_CK_N.
+Connected Module1 pin 92 to /RUN_PG.
+Connected Module1 pin 197 to GND.
+Connected Module1 pin 165 to /DSI0_D1_P.
+Connected Module1 pin 51 to /GPIO15.
+Connected Module1 pin 34 to /GPIO5.
+Connected Module1 pin 199 to /HDMI0_SDA.
+Connected Module1 pin 130 to /CAM0_D0_P.
+Connected Module1 pin 60 to GND.
+Connected Module1 pin 181 to /DSI1_D1_N.
+Add net /TRD1_N.
+Connected Module1 pin 6 to /TRD1_N.
+Connected Module1 pin 24 to /GPIO26.
+Connected Module1 pin 125 to GND.
+Connected Module1 pin 164 to /HDMI1_CK_P.
+Connected Module1 pin 49 to /GPIO18.
+Connected Module1 pin 131 to GND.
+Connected Module1 pin 94 to /AIN1.
+Connected Module1 pin 41 to /GPIO25.
+Connected Module1 pin 182 to /HDMI0_D0_P.
+Connected Module1 pin 172 to /HDMI0_D2_N.
+Connected Module1 pin 161 to GND.
+Connected Module1 pin 98 to GND.
+Connected Module1 pin 44 to /GPIO10.
+Connected Module1 pin 74 to GND.
+Add net unconnected-(Module1B-Reserved-Pad106).
+Connected Module1 pin 106 to unconnected-(Module1B-Reserved-Pad106).
+Connected Module1 pin 155 to GND.
+Connected Module1 pin 185 to GND.
+Connected Module1 pin 183 to /DSI1_D1_P.
+Connected Module1 pin 55 to /GPIO14.
+Connected Module1 pin 116 to /PCIE_RX_P.
+Connected Module1 pin 163 to /DSI0_D1_N.
+Add net unconnected-(Module1A-Ethernet_nLED1(3.3v)-Pad19).
+Connected Module1 pin 19 to unconnected-(Module1A-Ethernet_nLED1(3.3v)-Pad19).
+Connected Module1 pin 50 to /GPIO17.
+Connected Module1 pin 138 to GND.
+Connected Module1 pin 193 to /DSI1_D2_N.
+Connected Module1 pin 83 to /+5v.
+Connected Module1 pin 30 to /GPIO6.
+Connected Module1 pin 8 to GND.
+Connected Module1 pin 37 to /GPIO7.
+Connected Module1 pin 147 to /HDMI1_SCL.
+Connected Module1 pin 132 to GND.
+Connected Module1 pin 111 to /TV_OUT.
+Connected Module1 pin 77 to /+5v.
+Connected Module1 pin 151 to /HDMI0_CEC.
+Connected Module1 pin 16 to /SYNC_IN.
+Connected Module1 pin 32 to GND.
+Updated Module1 unit metadata.
+Updated BT1 symbol association from  to /824ff508-b93d-4c47-a8c7-dd7978a6d06c.
+Added Q1 (footprint 'Package_SON:Diodes_PowerDI3333-8').
+Changed REF** reference designator to Q1.
+Changed Q1 value from Diodes_PowerDI3333-8 to DMP3013SFV-7.
+Updated Q1 symbol association from  to /07312436-cbfc-403d-817f-31a628c8b060.
+Updated Q1 fields.
+Updated Q1 sheetname to '/'.
+Updated Q1 footprint filters to 'Diodes*PowerDI3333*'.
+Connected Q1 pin 3 to /+12v.
+Connected Q1 pin 5 to Net-(Q1-D).
+Connected Q1 pin 2 to /+12v.
+Connected Q1 pin 1 to /+12v.
+Connected Q1 pin 4 to Net-(D4-A).
+Updated Q1 unit metadata.
+Updated BT1 fields.
+Added R1 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R1.
+Changed R1 value from R_0402_1005Metric to 1k.
+Updated R1 symbol association from  to /f2dcbeaa-1b0e-4f90-b548-35c354941519.
+Updated R1 fields.
+Updated R1 sheetname to '/'.
+Updated R1 footprint filters to 'R_*'.
+Connected R1 pin 1 to Net-(D2-K).
+Connected R1 pin 2 to Net-(Module1A-PI_nLED_Activity).
+Updated R1 unit metadata.
+Updated BT1 sheetname to '/'.
+Added R2 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R2.
+Changed R2 value from R_0402_1005Metric to 470R.
+Updated R2 symbol association from  to /1fd98f35-5187-47f2-8e02-ef8a5af94caf.
+Updated R2 fields.
+Updated R2 sheetname to '/'.
+Updated R2 footprint filters to 'R_*'.
+Connected R2 pin 2 to /ETH_LEDG.
+Add net Net-(U3-LEDG_K).
+Connected R2 pin 1 to Net-(U3-LEDG_K).
+Updated R2 unit metadata.
+Add net Net-(BT1-+).
+Added R3 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R3.
+Changed R3 value from R_0402_1005Metric to 470R.
+Updated R3 symbol association from  to /4ecf0128-51e6-4d27-a7df-62743b79a834.
+Updated R3 fields.
+Updated R3 sheetname to '/'.
+Updated R3 footprint filters to 'R_*'.
+Add net Net-(U3-LEDY_K).
+Connected R3 pin 1 to Net-(U3-LEDY_K).
+Connected R3 pin 2 to /ETH_LEDY.
+Updated R3 unit metadata.
+Connected BT1 pin 1 to Net-(BT1-+).
+Added R4 (footprint 'Resistor_SMD:R_2010_5025Metric_Pad1.40x2.65mm_HandSolder').
+Changed REF** reference designator to R4.
+Changed R4 value from R_2010_5025Metric_Pad1.40x2.65mm_HandSolder to nf.
+Updated R4 symbol association from  to /54118481-c5ec-44af-aec5-5fe2ac4f608a.
+Updated R4 fields.
+Updated R4 sheetname to '/'.
+Updated R4 footprint filters to 'R_*'.
+Connected R4 pin 2 to /GPIO_VREF.
+Connected R4 pin 1 to /+1.8v.
+Updated R4 unit metadata.
+Connected BT1 pin 1 to Net-(BT1-+).
+Added R5 (footprint 'Resistor_SMD:R_2010_5025Metric_Pad1.40x2.65mm_HandSolder').
+Changed REF** reference designator to R5.
+Changed R5 value from R_2010_5025Metric_Pad1.40x2.65mm_HandSolder to 0R.
+Updated R5 symbol association from  to /e27634f7-a3cb-4f6b-ab6a-55f1f9a59000.
+Updated R5 fields.
+Updated R5 sheetname to '/'.
+Updated R5 footprint filters to 'R_*'.
+Connected R5 pin 1 to /+3.3v.
+Connected R5 pin 2 to /GPIO_VREF.
+Updated R5 unit metadata.
+Add net GND.
+Added R6 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R6.
+Changed R6 value from R_0402_1005Metric to 2.2K 1%.
+Updated R6 symbol association from  to /50a07e8d-462f-48ed-8594-a5a894377951.
+Updated R6 fields.
+Updated R6 sheetname to '/'.
+Updated R6 footprint filters to 'R_*'.
+Connected R6 pin 1 to /GPIO_VREF.
+Connected R6 pin 2 to /SDA1.
+Updated R6 unit metadata.
+Connected BT1 pin 2 to GND.
+Added R7 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R7.
+Changed R7 value from R_0402_1005Metric to 2.2K 1%.
+Updated R7 symbol association from  to /dc721697-1534-4dc4-9af1-f0d281809845.
+Updated R7 fields.
+Updated R7 sheetname to '/'.
+Updated R7 footprint filters to 'R_*'.
+Connected R7 pin 2 to /SCL1.
+Connected R7 pin 1 to /GPIO_VREF.
+Updated R7 unit metadata.
+Updated BT1 unit metadata.
+Added R8 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R8.
+Changed R8 value from R_0402_1005Metric to 2.2K 1%.
+Updated R8 symbol association from  to /36c90546-13c1-4678-bf1f-982f58f95fdb.
+Updated R8 fields.
+Updated R8 sheetname to '/'.
+Updated R8 footprint filters to 'R_*'.
+Add net /USBOTG.
+Connected R8 pin 2 to /USBOTG.
+Connected R8 pin 1 to Net-(J11-VBUS).
+Updated R8 unit metadata.
+Added C1 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Added R9 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R9.
+Changed R9 value from R_0402_1005Metric to 10R.
+Updated R9 symbol association from  to /c525d24f-5afa-4d45-8d3d-3becdc6046a9.
+Updated R9 fields.
+Updated R9 sheetname to '/'.
+Updated R9 footprint filters to 'R_*'.
+Connected R9 pin 1 to Net-(U16-SW).
+Connected R9 pin 2 to Net-(C57-Pad1).
+Updated R9 unit metadata.
+Changed REF** reference designator to C1.
+Added R10 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R10.
+Changed R10 value from R_0402_1005Metric to 1k.
+Updated R10 symbol association from  to /62e0e372-4d4d-43d0-a796-1430c4dcd1e8.
+Updated R10 fields.
+Updated R10 sheetname to '/'.
+Updated R10 footprint filters to 'R_*'.
+Connected R10 pin 1 to Net-(D1-K).
+Add net Net-(R10-Pad2).
+Connected R10 pin 2 to Net-(R10-Pad2).
+Updated R10 unit metadata.
+Changed C1 value from C_0402_1005Metric to 100n.
+Added R11 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R11.
+Changed R11 value from R_0402_1005Metric to 2.2K 1%.
+Updated R11 symbol association from  to /ee7d8219-71ba-408b-ba1f-8117818d1202.
+Updated R11 fields.
+Updated R11 sheetname to '/'.
+Updated R11 footprint filters to 'R_*'.
+Connected R11 pin 1 to /USBOTG.
+Connected R11 pin 2 to GND.
+Updated R11 unit metadata.
+Updated C1 symbol association from  to /2d419d47-8912-4ec3-9820-957e84982c44.
+Added R12 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R12.
+Changed R12 value from R_0402_1005Metric to 36K 1%.
+Updated R12 symbol association from  to /cdc79cba-980e-4d63-a734-64630421750e.
+Updated R12 fields.
+Updated R12 sheetname to '/'.
+Updated R12 footprint filters to 'R_*'.
+Add net Net-(U6-SCL/SMBCLK/CFG_SEL0).
+Connected R12 pin 1 to Net-(U6-SCL/SMBCLK/CFG_SEL0).
+Connected R12 pin 2 to GND.
+Updated R12 unit metadata.
+Updated C1 fields.
+Added R13 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R13.
+Changed R13 value from R_0402_1005Metric to 36K 1%.
+Updated R13 symbol association from  to /bdb9bd4f-da9b-41c0-9cd4-71b2e978b2fc.
+Updated R13 fields.
+Updated R13 sheetname to '/'.
+Updated R13 footprint filters to 'R_*'.
+Connected R13 pin 2 to GND.
+Add net Net-(U6-SDA/SMBDATA/NON_REM1).
+Connected R13 pin 1 to Net-(U6-SDA/SMBDATA/NON_REM1).
+Updated R13 unit metadata.
+Updated C1 sheetname to '/'.
+Added R14 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R14.
+Changed R14 value from R_0402_1005Metric to 36K 1%.
+Updated R14 symbol association from  to /813a462d-644e-4b6b-9a9d-a85e36b5553f.
+Updated R14 fields.
+Updated R14 sheetname to '/'.
+Updated R14 footprint filters to 'R_*'.
+Add net Net-(U6-SUSP_IND/LOCAL_PWR/NON_REM0).
+Connected R14 pin 1 to Net-(U6-SUSP_IND/LOCAL_PWR/NON_REM0).
+Connected R14 pin 2 to GND.
+Updated R14 unit metadata.
+Updated C1 footprint filters to 'C_*'.
+Added R15 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R15.
+Changed R15 value from R_0402_1005Metric to 12K 1%.
+Updated R15 symbol association from  to /0cda9073-85db-46a6-b8eb-9321d9487826.
+Updated R15 fields.
+Updated R15 sheetname to '/'.
+Updated R15 footprint filters to 'R_*'.
+Connected R15 pin 1 to GND.
+Add net Net-(U6-RBIAS).
+Connected R15 pin 2 to Net-(U6-RBIAS).
+Updated R15 unit metadata.
+Add net Net-(C1-Pad1).
+Added R16 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R16.
+Changed R16 value from R_0402_1005Metric to 36K 1%.
+Updated R16 symbol association from  to /025d422c-2935-433e-9dba-25e77bbbcddd.
+Updated R16 fields.
+Updated R16 sheetname to '/'.
+Updated R16 footprint filters to 'R_*'.
+Connected R16 pin 2 to GND.
+Add net Net-(U6-HS_IND/CFG_SEL1).
+Connected R16 pin 1 to Net-(U6-HS_IND/CFG_SEL1).
+Updated R16 unit metadata.
+Connected C1 pin 1 to Net-(C1-Pad1).
+Added R17 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R17.
+Changed R17 value from R_0402_1005Metric to nf.
+Updated R17 symbol association from  to /8f25fb81-b5b6-4687-88ae-75ac19b906dd.
+Updated R17 fields.
+Updated R17 sheetname to '/'.
+Updated R17 footprint filters to 'R_*'.
+Connected R17 pin 1 to /+3.3v.
+Connected R17 pin 2 to Net-(J7-DET_A).
+Updated R17 unit metadata.
+Connected C1 pin 2 to GND.
+Added R18 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R18.
+Changed R18 value from R_0402_1005Metric to nf.
+Updated R18 symbol association from  to /cb235e58-30de-4206-8c98-32d506acd239.
+Updated R18 fields.
+Updated R18 sheetname to '/'.
+Updated R18 footprint filters to 'R_*'.
+Connected R18 pin 2 to Net-(J7-DET_B).
+Connected R18 pin 1 to /Reserved.
+Updated R18 unit metadata.
+Updated C1 unit metadata.
+Added R19 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R19.
+Changed R19 value from R_0402_1005Metric to 510K 1%.
+Updated R19 symbol association from  to /0c31d1cc-84d2-4e96-a2c0-42117f798c67.
+Updated R19 fields.
+Updated R19 sheetname to '/'.
+Updated R19 footprint filters to 'R_*'.
+Connected R19 pin 1 to /nRTC_INT.
+Connected R19 pin 2 to /+5v.
+Updated R19 unit metadata.
+Added C3 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Added R20 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R20.
+Changed R20 value from R_0402_1005Metric to 510K 1%.
+Updated R20 symbol association from  to /165f6dd8-d640-4af5-9b42-b381c1cbc9e6.
+Updated R20 fields.
+Updated R20 sheetname to '/'.
+Updated R20 footprint filters to 'R_*'.
+Connected R20 pin 2 to /+5v.
+Connected R20 pin 1 to Net-(C24-Pad1).
+Updated R20 unit metadata.
+Changed REF** reference designator to C3.
+Added R21 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R21.
+Changed R21 value from R_0402_1005Metric to 36K 1%.
+Updated R21 symbol association from  to /fb9fedf8-df1a-482d-a057-a02e25d793ec.
+Updated R21 fields.
+Updated R21 sheetname to '/'.
+Updated R21 footprint filters to 'R_*'.
+Connected R21 pin 2 to /+3.3v.
+Connected R21 pin 1 to Net-(J17-Pin_3).
+Updated R21 unit metadata.
+Changed C3 value from C_0402_1005Metric to 100n.
+Added R22 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R22.
+Changed R22 value from R_0402_1005Metric to 10R.
+Updated R22 symbol association from  to /b91fcac0-6926-453d-ae9b-63ac1d6f71db.
+Updated R22 fields.
+Updated R22 sheetname to '/'.
+Updated R22 footprint filters to 'R_*'.
+Connected R22 pin 2 to Net-(C29-Pad1).
+Connected R22 pin 1 to Net-(U15-SW).
+Updated R22 unit metadata.
+Updated C3 symbol association from  to /673f3072-0be0-4d9f-a754-897a1d3ff90b.
+Added R23 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R23.
+Changed R23 value from R_0402_1005Metric to 12K 1%.
+Updated R23 symbol association from  to /ad10b0b1-b694-435a-a0eb-7b0fa13efa2f.
+Updated R23 fields.
+Updated R23 sheetname to '/'.
+Updated R23 footprint filters to 'R_*'.
+Connected R23 pin 2 to Net-(C64-Pad1).
+Connected R23 pin 1 to Net-(U15-COMP).
+Updated R23 unit metadata.
+Updated C3 fields.
+Added R24 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R24.
+Changed R24 value from R_0402_1005Metric to 47K 1%.
+Updated R24 symbol association from  to /9bb7eb27-92a6-41fc-b154-b5dfeba54840.
+Updated R24 fields.
+Updated R24 sheetname to '/'.
+Updated R24 footprint filters to 'R_*'.
+Connected R24 pin 1 to /+3.3v.
+Connected R24 pin 2 to Net-(U15-FB).
+Updated R24 unit metadata.
+Updated C3 sheetname to '/'.
+Added R25 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R25.
+Changed R25 value from R_0402_1005Metric to 20K 1%.
+Updated R25 symbol association from  to /defde22c-e853-4dc2-a48a-b76244c7313e.
+Updated R25 fields.
+Updated R25 sheetname to '/'.
+Updated R25 footprint filters to 'R_*'.
+Connected R25 pin 2 to Net-(C60-Pad1).
+Connected R25 pin 1 to Net-(U16-COMP).
+Updated R25 unit metadata.
+Updated C3 footprint filters to 'C_*'.
+Added R26 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R26.
+Changed R26 value from R_0402_1005Metric to 12K 1%.
+Updated R26 symbol association from  to /5ff68bab-f0b1-417c-9df8-a88722a2b9d6.
+Updated R26 fields.
+Updated R26 sheetname to '/'.
+Updated R26 footprint filters to 'R_*'.
+Connected R26 pin 1 to Net-(D4-A).
+Connected R26 pin 2 to GND.
+Updated R26 unit metadata.
+Add net /+3.3v.
+Added R27 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R27.
+Changed R27 value from R_0402_1005Metric to 12K 1%.
+Updated R27 symbol association from  to /791668a9-80e8-4ffa-9d9a-d90d10e770f8.
+Updated R27 fields.
+Updated R27 sheetname to '/'.
+Updated R27 footprint filters to 'R_*'.
+Connected R27 pin 1 to /+5v.
+Connected R27 pin 2 to Net-(U16-FB).
+Updated R27 unit metadata.
+Connected C3 pin 1 to /+3.3v.
+Added R28 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R28.
+Changed R28 value from R_0402_1005Metric to 2.2K 1%.
+Updated R28 symbol association from  to /d2a5e5ba-ef5e-4ec2-a147-12d39ec164c1.
+Updated R28 fields.
+Updated R28 sheetname to '/'.
+Updated R28 footprint filters to 'R_*'.
+Connected R28 pin 2 to GND.
+Connected R28 pin 1 to Net-(U16-FB).
+Updated R28 unit metadata.
+Connected C3 pin 2 to GND.
+Added R29 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R29.
+Changed R29 value from R_0402_1005Metric to 12K 1%.
+Updated R29 symbol association from  to /ba6a5551-f483-4e87-aa4f-bb5562c7b801.
+Updated R29 fields.
+Updated R29 sheetname to '/'.
+Updated R29 footprint filters to 'R_*'.
+Connected R29 pin 2 to /SD_PWR_ON.
+Connected R29 pin 1 to /+3.3v.
+Updated R29 unit metadata.
+Updated C3 unit metadata.
+Added R30 (footprint 'Resistor_SMD:R_0402_1005Metric').
+Changed REF** reference designator to R30.
+Changed R30 value from R_0402_1005Metric to 15K 1%.
+Updated R30 symbol association from  to /ad1fd70e-3d10-4af8-b9c4-ded4d214f40b.
+Updated R30 fields.
+Updated R30 sheetname to '/'.
+Updated R30 footprint filters to 'R_*'.
+Connected R30 pin 2 to GND.
+Connected R30 pin 1 to Net-(U15-FB).
+Updated R30 unit metadata.
+Added C4 (footprint 'Capacitor_SMD:C_0402_1005Metric').
+Added TP1 (footprint 'TestPoint:TestPoint_Pad_2.0x2.0mm').
+Changed REF** reference designator to TP1.
+Changed TP1 value from TestPoint_Pad_2.0x2.0mm to TestPoint.
+Updated TP1 symbol association from  to /0b0a96b5-41ab-413e-94e2-973259e319cf.
+Updated TP1 fields.
+Updated TP1 sheetname to '/'.
+Updated TP1 footprint filters to 'Pin* Test*'.
+Removed TP1 'exclude from BOM' fabrication attribute.
+Removed TP1 'exclude from position files' fabrication attribute.
+Connected TP1 pin 1 to /+3.3v.
+Updated TP1 unit metadata.
+Changed REF** reference designator to C4.
+Added TP2 (footprint 'TestPoint:TestPoint_Pad_2.0x2.0mm').
+Changed REF** reference designator to TP2.
+Changed TP2 value from TestPoint_Pad_2.0x2.0mm to TestPoint.
+Updated TP2 symbol association from  to /a8bd03f0-c39b-41d6-952e-4ffa6e03f44e.
+Updated TP2 fields.
+Updated TP2 sheetname to '/'.
+Updated TP2 footprint filters to 'Pin* Test*'.
+Removed TP2 'exclude from BOM' fabrication attribute.
+Removed TP2 'exclude from position files' fabrication attribute.
+Connected TP2 pin 1 to /+12v.
+Updated TP2 unit metadata.
+Changed C4 value from C_0402_1005Metric to 100n.
+Added TP3 (footprint 'TestPoint:TestPoint_Pad_2.0x2.0mm').
+Changed REF** reference designator to TP3.
+Changed TP3 value from TestPoint_Pad_2.0x2.0mm to TestPoint.
+Updated TP3 symbol association from  to /c3ba742f-7c98-4bde-ab08-1daa8e25d4a6.
+Updated TP3 fields.
+Updated TP3 sheetname to '/'.
+Updated TP3 footprint filters to 'Pin* Test*'.
+Removed TP3 'exclude from BOM' fabrication attribute.
+Removed TP3 'exclude from position files' fabrication attribute.
+Connected TP3 pin 1 to Net-(D2-K).
+Updated TP3 unit metadata.
+Updated C4 symbol association from  to /75330a85-f900-453c-b54e-22a26045a6b4.
+Added TP4 (footprint 'TestPoint:TestPoint_Pad_2.0x2.0mm').
+Changed REF** reference designator to TP4.
+Changed TP4 value from TestPoint_Pad_2.0x2.0mm to TestPoint.
+Updated TP4 symbol association from  to /d7097b34-597b-4932-bcc4-68a7358fc67e.
+Updated TP4 fields.
+Updated TP4 sheetname to '/'.
+Updated TP4 footprint filters to 'Pin* Test*'.
+Removed TP4 'exclude from BOM' fabrication attribute.
+Removed TP4 'exclude from position files' fabrication attribute.
+Connected TP4 pin 1 to /+5v.
+Updated TP4 unit metadata.
+Updated C4 fields.
+Added TP5 (footprint 'TestPoint:TestPoint_Pad_2.0x2.0mm').
+Changed REF** reference designator to TP5.
+Changed TP5 value from TestPoint_Pad_2.0x2.0mm to TestPoint.
+Updated TP5 symbol association from  to /2675e0a9-b623-4d6b-97ae-44378659f826.
+Updated TP5 fields.
+Updated TP5 sheetname to '/'.
+Updated TP5 footprint filters to 'Pin* Test*'.
+Removed TP5 'exclude from BOM' fabrication attribute.
+Removed TP5 'exclude from position files' fabrication attribute.
+Connected TP5 pin 1 to Net-(D1-K).
+Updated TP5 unit metadata.
+Updated C4 sheetname to '/'.
+Added TP6 (footprint 'TestPoint:TestPoint_Pad_2.0x2.0mm').
+Changed REF** reference designator to TP6.
+Changed TP6 value from TestPoint_Pad_2.0x2.0mm to TestPoint.
+Updated TP6 symbol association from  to /c7c697ee-5f9f-468b-90de-e1534b7dabfe.
+Updated TP6 fields.
+Updated TP6 sheetname to '/'.
+Updated TP6 footprint filters to 'Pin* Test*'.
+Removed TP6 'exclude from BOM' fabrication attribute.
+Removed TP6 'exclude from position files' fabrication attribute.
+Connected TP6 pin 1 to GND.
+Updated TP6 unit metadata.
+Updated C4 footprint filters to 'C_*'.
+Added U1 (footprint 'Package_SON:USON-10_2.5x1.0mm_P0.5mm').
+Changed REF** reference designator to U1.
+Changed U1 value from USON-10_2.5x1.0mm_P0.5mm to TPD4EUSB30.
+Updated U1 symbol association from  to /0bbe3bdc-8438-47a5-9be8-fab185c60a68.
+Updated U1 fields.
+Updated U1 sheetname to '/'.
+Updated U1 footprint filters to 'USON*2.5x1.0mm*P0.5mm*'.
+Connected U1 pin 2 to /TRD3_N.
+Connected U1 pin 10 to /TRD3_P.
+Connected U1 pin 4 to /TRD2_N.
+Connected U1 pin 5 to /TRD2_P.
+Connected U1 pin 7 to /TRD2_N.
+Connected U1 pin 3 to GND.
+Connected U1 pin 8 to GND.
+Connected U1 pin 1 to /TRD3_P.
+Connected U1 pin 9 to /TRD3_N.
+Connected U1 pin 6 to /TRD2_P.
+Updated U1 unit metadata.
+Connected C4 pin 2 to GND.
+Added U2 (footprint 'Package_SON:USON-10_2.5x1.0mm_P0.5mm').
+Changed REF** reference designator to U2.
+Changed U2 value from USON-10_2.5x1.0mm_P0.5mm to TPD4EUSB30.
+Updated U2 symbol association from  to /1e6b2cf2-c622-4d8d-bbd9-f25f3d854ddb.
+Updated U2 fields.
+Updated U2 sheetname to '/'.
+Updated U2 footprint filters to 'USON*2.5x1.0mm*P0.5mm*'.
+Connected U2 pin 8 to GND.
+Connected U2 pin 7 to /TRD0_N.
+Connected U2 pin 3 to GND.
+Connected U2 pin 4 to /TRD0_N.
+Connected U2 pin 2 to /TRD1_N.
+Connected U2 pin 5 to /TRD0_P.
+Connected U2 pin 6 to /TRD0_P.
+Connected U2 pin 10 to /TRD1_P.
+Connected U2 pin 9 to /TRD1_N.
+Connected U2 pin 1 to /TRD1_P.
+Updated U2 unit metadata.
+Connected C4 pin 1 to /+3.3v.
+Added U3 (footprint 'CM4IO:TRJG0926HENL').
+Changed REF** reference designator to U3.
+Changed U3 value from TRJG0926HENL to MagJack-A70-112-331N126.
+Updated U3 symbol association from  to /bc37b630-9fb2-407b-b7a7-dd7f4b5ec008.
+Updated U3 fields.
+Updated U3 sheetname to '/'.
+Connected U3 pin 11 to /TR0_TAP.
+Connected U3 pin 14 to /TR3_TAP.
+Connected U3 pin 1 to /TRD0_P.
+Connected U3 pin 5 to Net-(C1-Pad1).
+Connected U3 pin 17 to /+3.3v.
+Connected U3 pin 19 to GND.
+Connected U3 pin 3 to /TRD1_P.
+Connected U3 pin 7 to /TRD2_P.
+Connected U3 pin 10 to /TRD3_N.
+Connected U3 pin 15 to /+3.3v.
+Connected U3 pin 8 to /TRD2_N.
+Connected U3 pin 2 to /TRD0_N.
+Connected U3 pin 6 to /TRD1_N.
+Connected U3 pin 12 to /TR1_TAP.
+Connected U3 pin 13 to /TR2_TAP.
+Connected U3 pin 16 to Net-(U3-LEDG_K).
+Connected U3 pin 4 to Net-(C1-Pad1).
+Connected U3 pin 20 to GND.
+Connected U3 pin 9 to /TRD3_P.
+Connected U3 pin 18 to Net-(U3-LEDY_K).
+Updated U3 unit metadata.
+Updated C4 unit metadata.
+Added U4 (footprint 'Package_SON:USON-10_2.5x1.0mm_P0.5mm').
+Changed REF** reference designator to U4.
+Changed U4 value from USON-10_2.5x1.0mm_P0.5mm to TPD4EUSB30.
+Updated U4 symbol association from  to /e5dd211f-de83-4a32-a504-1cae6cc6c3d4.
+Updated U4 fields.
+Updated U4 sheetname to '/'.
+Updated U4 footprint filters to 'USON*2.5x1.0mm*P0.5mm*'.
+Connected U4 pin 5 to /USBD_P.
+Connected U4 pin 3 to GND.
+Add net Net-(U4-D1+).
+Connected U4 pin 1 to Net-(U4-D1+).
+Connected U4 pin 6 to /USBD_P.
+Connected U4 pin 8 to GND.
+Add net Net-(U4-D1-).
+Connected U4 pin 9 to Net-(U4-D1-).
+Connected U4 pin 4 to /USBD_N.
+Connected U4 pin 7 to /USBD_N.
+Connected U4 pin 10 to Net-(U4-D1+).
+Connected U4 pin 2 to Net-(U4-D1-).
+Updated U4 unit metadata.
+Added C5 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Added U5 (footprint 'Package_TO_SOT_SMD:SOT-353_SC-70-5').
+Changed REF** reference designator to U5.
+Changed U5 value from SOT-353_SC-70-5 to 74LVC1G07SE-7.
+Updated U5 symbol association from  to /8b8e2247-a6fa-4ea9-a182-043bd60855be.
+Updated U5 fields.
+Updated U5 sheetname to '/'.
+Updated U5 footprint filters to 'SOT* SG-*'.
+Connected U5 pin 4 to Net-(R10-Pad2).
+Connected U5 pin 2 to /nPWR_LED.
+Connected U5 pin 3 to GND.
+Connected U5 pin 5 to /+3.3v.
+Updated U5 unit metadata.
+Changed REF** reference designator to C5.
+Added U6 (footprint 'Package_DFN_QFN:QFN-36-1EP_6x6mm_P0.5mm_EP3.7x3.7mm').
+Changed REF** reference designator to U6.
+Changed U6 value from QFN-36-1EP_6x6mm_P0.5mm_EP3.7x3.7mm to USB2514B-I/M2.
+Updated U6 symbol association from  to /3c9e53df-10fb-4e76-833a-a370b9ea2e31.
+Updated U6 fields.
+Updated U6 sheetname to '/'.
+Updated U6 footprint filters to 'QFN*6x6mm*P0.5mm*'.
+Connected U6 pin 33 to Net-(U6-XTALIN/CLKIN).
+Connected U6 pin 5 to /+3.3v.
+Connected U6 pin 28 to Net-(U6-SUSP_IND/LOCAL_PWR/NON_REM0).
+Add net /nOCS1.
+Connected U6 pin 19 to /nOCS1.
+Connected U6 pin 9 to /HD4_P.
+Connected U6 pin 25 to Net-(U6-HS_IND/CFG_SEL1).
+Connected U6 pin 23 to /+3.3v.
+Connected U6 pin 2 to /HD1_P.
+Connected U6 pin 21 to /nOCS1.
+Connected U6 pin 8 to /HD4_N.
+Connected U6 pin 1 to /HD1_N.
+Add net unconnected-(U6-CRFILT-Pad14).
+Connected U6 pin 14 to unconnected-(U6-CRFILT-Pad14).
+Connected U6 pin 32 to Net-(U6-XTALOUT).
+Connected U6 pin 27 to /+3.3v.
+Add net unconnected-(U6-PRTPWR2/BC_EN2-Pad16).
+Connected U6 pin 16 to unconnected-(U6-PRTPWR2/BC_EN2-Pad16).
+Connected U6 pin 3 to /HD2_N.
+Connected U6 pin 7 to /HD3_P.
+Add net /USBH_N.
+Connected U6 pin 30 to /USBH_N.
+Connected U6 pin 24 to Net-(U6-SCL/SMBCLK/CFG_SEL0).
+Connected U6 pin 37 to GND.
+Add net unconnected-(U6-PRTPWR4/BC_EN4-Pad20).
+Connected U6 pin 20 to unconnected-(U6-PRTPWR4/BC_EN4-Pad20).
+Connected U6 pin 6 to /HD3_N.
+Connected U6 pin 4 to /HD2_P.
+Add net unconnected-(U6-TEST-Pad11).
+Connected U6 pin 11 to unconnected-(U6-TEST-Pad11).
+Add net unconnected-(U6-PRTPWR3/BC_EN3-Pad18).
+Connected U6 pin 18 to unconnected-(U6-PRTPWR3/BC_EN3-Pad18).
+Connected U6 pin 29 to /+3.3v.
+Connected U6 pin 26 to /nEXTRST.
+Connected U6 pin 15 to /+3.3v.
+Add net /USBH_P.
+Connected U6 pin 31 to /USBH_P.
+Connected U6 pin 36 to /+3.3v.
+Connected U6 pin 10 to /+3.3v.
+Connected U6 pin 35 to Net-(U6-RBIAS).
+Connected U6 pin 13 to /nOCS1.
+Connected U6 pin 22 to Net-(U6-SDA/SMBDATA/NON_REM1).
+Add net unconnected-(U6-PLLFILT-Pad34).
+Connected U6 pin 34 to unconnected-(U6-PLLFILT-Pad34).
+Connected U6 pin 17 to /nOCS1.
+Add net /PWR1.
+Connected U6 pin 12 to /PWR1.
+Updated U6 unit metadata.
+Changed C5 value from C_0805_2012Metric to 10u.
+Added U8 (footprint 'Package_SO:SOIC-8_3.9x4.9mm_P1.27mm').
+Changed REF** reference designator to U8.
+Changed U8 value from SOIC-8_3.9x4.9mm_P1.27mm to PCF85063AT/AAZ.
+Updated U8 symbol association from  to /3a5ecd4f-6fb9-4acd-96f0-cea61ef57281.
+Updated U8 fields.
+Updated U8 sheetname to '/'.
+Updated U8 footprint filters to 'SOIC*3.9x4.9mm*P1.27mm*'.
+Add net unconnected-(U8-CLKO-Pad7).
+Connected U8 pin 7 to unconnected-(U8-CLKO-Pad7).
+Connected U8 pin 4 to GND.
+Connected U8 pin 8 to Net-(U8-VDD).
+Add net Net-(U8-OSCI).
+Connected U8 pin 1 to Net-(U8-OSCI).
+Connected U8 pin 3 to /nRTC_INT.
+Add net /SDA.
+Connected U8 pin 5 to /SDA.
+Add net Net-(U8-OSCO).
+Connected U8 pin 2 to Net-(U8-OSCO).
+Add net /SCL.
+Connected U8 pin 6 to /SCL.
+Updated U8 unit metadata.
+Updated C5 symbol association from  to /c8081e71-6e2f-48d3-a9b6-84b87d52f1d1.
+Added U9 (footprint 'Package_TO_SOT_SMD:SOT-353_SC-70-5').
+Changed REF** reference designator to U9.
+Changed U9 value from SOT-353_SC-70-5 to 74LVC1G07SE-7.
+Updated U9 symbol association from  to /c56016b0-0cae-45ea-9aa5-7d6957c4e827.
+Updated U9 fields.
+Updated U9 sheetname to '/'.
+Updated U9 footprint filters to 'SOT* SG-*'.
+Connected U9 pin 5 to /+5v.
+Connected U9 pin 2 to /RUN_PG.
+Connected U9 pin 4 to Net-(J2-Pin_13).
+Connected U9 pin 3 to GND.
+Updated U9 unit metadata.
+Updated C5 fields.
+Added U11 (footprint 'Package_SO:MSOP-8_3x3mm_P0.65mm').
+Changed REF** reference designator to U11.
+Changed U11 value from MSOP-8_3x3mm_P0.65mm to EMC2301-1-ACZL-TR.
+Updated U11 symbol association from  to /932d5556-5f0a-4f32-9c68-4f1645b9a748.
+Updated U11 fields.
+Updated U11 sheetname to '/'.
+Connected U11 pin 1 to /SDA.
+Connected U11 pin 5 to Net-(J17-Pin_4).
+Connected U11 pin 3 to /+3.3v.
+Connected U11 pin 2 to /SCL.
+Add net unconnected-(U11-CLK-Pad7).
+Connected U11 pin 7 to unconnected-(U11-CLK-Pad7).
+Connected U11 pin 4 to GND.
+Add net unconnected-(U11-nALERT-Pad8).
+Connected U11 pin 8 to unconnected-(U11-nALERT-Pad8).
+Connected U11 pin 6 to Net-(J17-Pin_3).
+Updated U11 unit metadata.
+Updated C5 sheetname to '/'.
+Added U12 (footprint 'Package_TO_SOT_SMD:SOT-23').
+Changed REF** reference designator to U12.
+Changed U12 value from SOT-23 to RT9742SNGV.
+Updated U12 symbol association from  to /dda14a55-35bd-4bc0-8ffb-317a225365bb.
+Updated U12 fields.
+Updated U12 sheetname to '/'.
+Connected U12 pin 3 to GND.
+Connected U12 pin 2 to /HDMI_5v.
+Connected U12 pin 1 to /+5v.
+Updated U12 unit metadata.
+Updated C5 footprint filters to 'C_*'.
+Added U13 (footprint 'Package_SO:MSOP-10_3x3mm_P0.5mm').
+Changed REF** reference designator to U13.
+Changed U13 value from MSOP-10_3x3mm_P0.5mm to FSUSB42MUX.
+Updated U13 symbol association from  to /d0238d7b-319a-49e6-9456-9e63bcd987df.
+Updated U13 fields.
+Updated U13 sheetname to '/'.
+Connected U13 pin 6 to /USBH_N.
+Connected U13 pin 5 to GND.
+Connected U13 pin 1 to /+3.3v.
+Connected U13 pin 8 to /USBD_N.
+Connected U13 pin 2 to /USBOTG.
+Connected U13 pin 10 to GND.
+Connected U13 pin 3 to /USB2_P.
+Connected U13 pin 7 to /USBH_P.
+Connected U13 pin 9 to /USBD_P.
+Connected U13 pin 4 to /USB2_N.
+Updated U13 unit metadata.
+Add net /SD_PWR.
+Added U14 (footprint 'Package_TO_SOT_SMD:SOT-353_SC-70-5').
+Changed REF** reference designator to U14.
+Changed U14 value from SOT-353_SC-70-5 to 74LVC1G07SE-7.
+Updated U14 symbol association from  to /804708ba-afc1-494d-be82-131a6e87092f.
+Updated U14 fields.
+Updated U14 sheetname to '/'.
+Updated U14 footprint filters to 'SOT* SG-*'.
+Connected U14 pin 3 to GND.
+Connected U14 pin 2 to Net-(C24-Pad1).
+Connected U14 pin 4 to /GLOBAL_EN.
+Connected U14 pin 5 to /+5v.
+Updated U14 unit metadata.
+Connected C5 pin 1 to /SD_PWR.
+Added U15 (footprint 'CM4IO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm_ThermalVias').
+Changed U16 reference designator to U15.
+Updated U15 symbol association from  to /838575ef-1fb8-4fe9-9c64-c2930a53cd87.
+Updated U15 fields.
+Updated U15 sheetname to '/'.
+Connected U15 pin 1 to Net-(U15-BST).
+Connected U15 pin 9 to GND.
+Connected U15 pin 9 to GND.
+Connected U15 pin 9 to GND.
+Connected U15 pin 5 to Net-(U15-FB).
+Connected U15 pin 6 to Net-(U15-COMP).
+Connected U15 pin 4 to Net-(U15-SS).
+Connected U15 pin 3 to /+12v.
+Connected U15 pin 9 to GND.
+Connected U15 pin 7 to GND.
+Connected U15 pin 9 to GND.
+Connected U15 pin 9 to GND.
+Connected U15 pin 2 to /+12v.
+Connected U15 pin 9 to GND.
+Connected U15 pin 8 to Net-(U15-SW).
+Connected U15 pin 9 to GND.
+Connected U15 pin 9 to GND.
+Connected U15 pin 9 to GND.
+Updated U15 unit metadata.
+Connected C5 pin 2 to GND.
+Added U16 (footprint 'Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm_ThermalVias').
+Changed REF** reference designator to U16.
+Changed U16 value from SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm_ThermalVias to AP64501SP-13.
+Updated U16 symbol association from  to /55d7aca9-26fa-41ac-843e-b191a8ef9585.
+Updated U16 fields.
+Updated U16 sheetname to '/'.
+Connected U16 pin 9 to GND.
+Connected U16 pin 8 to Net-(U16-SW).
+Connected U16 pin 4 to Net-(U16-SS).
+Connected U16 pin 9 to GND.
+Connected U16 pin 9 to GND.
+Connected U16 pin 5 to Net-(U16-FB).
+Connected U16 pin 9 to GND.
+Connected U16 pin 2 to /+12v.
+Connected U16 pin 9 to GND.
+Connected U16 pin 9 to GND.
+Connected U16 pin 6 to Net-(U16-COMP).
+Connected U16 pin 9 to GND.
+Connected U16 pin 7 to GND.
+Connected U16 pin 3 to /+12v.
+Connected U16 pin 9 to GND.
+Connected U16 pin 9 to GND.
+Connected U16 pin 9 to GND.
+Connected U16 pin 1 to Net-(U16-BST).
+Updated U16 unit metadata.
+Updated C5 unit metadata.
+Added U18 (footprint 'Package_TO_SOT_SMD:SOT-23-5').
+Changed REF** reference designator to U18.
+Changed U18 value from SOT-23-5 to RT9742GGJ5.
+Updated U18 symbol association from  to /5b7c7565-5437-4117-acea-ba9dc00a1bfb.
+Updated U18 fields.
+Updated U18 sheetname to '/'.
+Connected U18 pin 2 to GND.
+Add net unconnected-(U18-nFLG-Pad3).
+Connected U18 pin 3 to unconnected-(U18-nFLG-Pad3).
+Connected U18 pin 4 to /SD_PWR_ON.
+Connected U18 pin 1 to /SD_PWR.
+Connected U18 pin 5 to /+3.3v.
+Updated U18 unit metadata.
+Added C6 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Added Y1 (footprint 'Crystal:Crystal_SMD_HC49-SD').
+Changed REF** reference designator to Y1.
+Changed Y1 value from Crystal_SMD_HC49-SD to 24MHz.
+Updated Y1 symbol association from  to /06fd63fd-82eb-4154-a9b6-e4b50632ba6a.
+Updated Y1 fields.
+Updated Y1 sheetname to '/'.
+Updated Y1 footprint filters to 'Crystal*'.
+Connected Y1 pin 1 to Net-(U6-XTALIN/CLKIN).
+Connected Y1 pin 2 to Net-(U6-XTALOUT).
+Updated Y1 unit metadata.
+Changed REF** reference designator to C6.
+Added Y2 (footprint 'Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm').
+Changed REF** reference designator to Y2.
+Changed Y2 value from Crystal_SMD_3215-2Pin_3.2x1.5mm to X32K768S301.
+Updated Y2 symbol association from  to /816574c8-ade3-4cbf-9e92-522f61b3ab5b.
+Updated Y2 fields.
+Updated Y2 sheetname to '/'.
+Updated Y2 footprint filters to 'Crystal*'.
+Connected Y2 pin 1 to Net-(U8-OSCO).
+Connected Y2 pin 2 to Net-(U8-OSCI).
+Updated Y2 unit metadata.
+Warning: No net found for component J16 pad MP (no pin MP in symbol).
+Warning: No net found for component U14 pad 1 (no pin 1 in symbol).
+Warning: No net found for component J16 pad MP (no pin MP in symbol).
+Warning: No net found for component J4 pad MP (no pin MP in symbol).
+Warning: No net found for component J12 pad 19 (no pin 19 in symbol).
+Warning: No net found for component J12 pad 19 (no pin 19 in symbol).
+Warning: No net found for component J5 pad MP (no pin MP in symbol).
+Warning: No net found for component J5 pad MP (no pin MP in symbol).
+Warning: No net found for component J15 pad MP (no pin MP in symbol).
+Warning: No net found for component J4 pad MP (no pin MP in symbol).
+Warning: No net found for component U5 pad 1 (no pin 1 in symbol).
+Warning: No net found for component U9 pad 1 (no pin 1 in symbol).
+Warning: No net found for component J15 pad MP (no pin MP in symbol).
+
+
+Info: Total warnings: 13, errors: 0.

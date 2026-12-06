@@ -1,0 +1,4 @@
+(version 1)
+(rule "J11 micro-USB shell tabs reach the board edge by design"
+  (condition "A.memberOfFootprint('J11')")
+  (constraint edge_clearance (min 0mm)))
